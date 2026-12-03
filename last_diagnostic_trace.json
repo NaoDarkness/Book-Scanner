@@ -1,0 +1,827 @@
+{
+  "book_file": "Rescuing Godlings - red12.txt",
+  "chapters_scanned": 60,
+  "total_chapters_in_book": 60,
+  "distinctive_book_vocabulary": [
+    {
+      "word": "lion",
+      "tfidf_sum": 18.47
+    },
+    {
+      "word": "nails",
+      "tfidf_sum": 14.44
+    },
+    {
+      "word": "atlas",
+      "tfidf_sum": 13.28
+    },
+    {
+      "word": "phersy",
+      "tfidf_sum": 12.86
+    },
+    {
+      "word": "room",
+      "tfidf_sum": 12.48
+    },
+    {
+      "word": "karmilla",
+      "tfidf_sum": 11.7
+    },
+    {
+      "word": "sister",
+      "tfidf_sum": 10.91
+    },
+    {
+      "word": "asks",
+      "tfidf_sum": 10.71
+    },
+    {
+      "word": "says",
+      "tfidf_sum": 10.37
+    },
+    {
+      "word": "metal",
+      "tfidf_sum": 10.25
+    },
+    {
+      "word": "voice",
+      "tfidf_sum": 10.02
+    },
+    {
+      "word": "ghura",
+      "tfidf_sum": 9.79
+    },
+    {
+      "word": "dice",
+      "tfidf_sum": 9.73
+    },
+    {
+      "word": "maybe",
+      "tfidf_sum": 9.62
+    },
+    {
+      "word": "planet",
+      "tfidf_sum": 9.45
+    },
+    {
+      "word": "poppy",
+      "tfidf_sum": 9.4
+    },
+    {
+      "word": "help",
+      "tfidf_sum": 9.36
+    },
+    {
+      "word": "primarch",
+      "tfidf_sum": 9.24
+    }
+  ],
+  "ip_and_frontmatter_trace": {
+    "classification": "Fanfiction of Single IP (Warhammer 40k)",
+    "series_status": "Standalone",
+    "detected_franchises": [
+      {
+        "ip": "Warhammer 40k",
+        "parent": "Warhammer",
+        "distinct_markers": 4,
+        "total_hits": 24
+      }
+    ],
+    "beginning_tags_found": [
+      "comedy",
+      "warhammer40k",
+      "tallgals",
+      "youdontneedtoknowthelore",
+      "psykermc",
+      "trauma",
+      "longstory",
+      "fun",
+      "primarch",
+      "primarchs",
+      "adventure",
+      "femaleprimarchs Likes: 395 Reader Input: Medium Goodbye",
+      "Home Charadon",
+      "Ultima Segmentum",
+      "far above the rest of creation. It continues downward",
+      "outside",
+      "for millennia. But suddenly",
+      "a fire is lit. It cackles to life",
+      "a dancing ember",
+      "a flickering",
+      "its vibrant soul",
+      "cracks. Twenty smaller lights are cast away",
+      "waning and surging as is their whim",
+      "reaching far and wide. They laugh and cry both noise and light",
+      "all but demanding attention",
+      "caged",
+      "tortured and broken. Made a mockery of",
+      "stolen",
+      "away from these predators",
+      "sweat-covered limbs frantically flailing",
+      "of thundering storms",
+      "of lonely peaks",
+      "sealed away under seas of molten rocks",
+      "trapped in tall",
+      "decrepit towers",
+      "locked in a small white room",
+      "sent to die in impossible battles... Tears drip alongside blood",
+      "your mind comes awake. Yet another dream",
+      "at a glance. Borne into the purple robes of a royal",
+      "of a relatively well-off empire at that. Your neighbors are scant"
+    ],
+    "raw_header_preview": "Rescuing Godlings by red12 Status: In-Progress Published: 2024-10-01 Updated: 2026-11-17 Packaged: 2026-11-18 00:32:51 Rating: mature Chapters: 56 Words: 971,156 Publisher: fiction.live Summary: If you were reborn in hell, what would you do? Probably try and find someone strong to mooch off of. You are a prince. Seems good, right? Wrong. Warhammer is not kind, not even to royalty. Thankfully, there are plenty of demigods in need of rescuing, and their father will surely be oh so grateful, right? Tags: comedy, warhammer40k, tallgals, youdontneed"
+  },
+  "genre_and_subgenre_trace": {
+    "prescribed_genres": [
+      {
+        "genre": "Science Fiction",
+        "score": 0.68,
+        "chapter_coverage_pct": 75.0
+      },
+      {
+        "genre": "Horror",
+        "score": 0.734,
+        "chapter_coverage_pct": 83.3
+      },
+      {
+        "genre": "Thriller & Suspense",
+        "score": 0.539,
+        "chapter_coverage_pct": 86.7
+      },
+      {
+        "genre": "Drama / Tragedy",
+        "score": 0.53,
+        "chapter_coverage_pct": 73.3
+      },
+      {
+        "genre": "Fantasy",
+        "score": 0.516,
+        "chapter_coverage_pct": 43.3
+      },
+      {
+        "genre": "Comedy / Satire",
+        "score": 0.347,
+        "chapter_coverage_pct": 20.0
+      }
+    ],
+    "near_miss_genres": [
+      {
+        "genre": "Fantasy",
+        "score": 0.516,
+        "chapter_coverage_pct": 43.3
+      },
+      {
+        "genre": "Science Fiction",
+        "score": 0.68,
+        "chapter_coverage_pct": 28.3
+      },
+      {
+        "genre": "Contemporary / Realistic Fiction",
+        "score": 0.349,
+        "chapter_coverage_pct": 81.7
+      },
+      {
+        "genre": "Comedy / Satire",
+        "score": 0.347,
+        "chapter_coverage_pct": 20.0
+      }
+    ],
+    "prescribed_subgenres": [
+      {
+        "genre": "Horror",
+        "subgenre": "Gothic / Psychological Horror",
+        "bisac": "FIC015010 - FICTION / Gothic",
+        "score": 0.651,
+        "chapter_coverage_pct": 91.7
+      },
+      {
+        "genre": "Fantasy",
+        "subgenre": "Dark Fantasy / Grimdark",
+        "bisac": "FIC009010 - FICTION / Fantasy / Dark Fantasy",
+        "score": 0.577,
+        "chapter_coverage_pct": 88.3
+      },
+      {
+        "genre": "Literary Fiction",
+        "subgenre": "Philosophical / Psychological",
+        "bisac": "FIC019000 - FICTION / Literary",
+        "score": 0.575,
+        "chapter_coverage_pct": 75.0
+      },
+      {
+        "genre": "Fantasy",
+        "subgenre": "High / Epic Fantasy",
+        "bisac": "FIC009020 - FICTION / Fantasy / Epic",
+        "score": 0.52,
+        "chapter_coverage_pct": 36.7
+      },
+      {
+        "genre": "Fantasy",
+        "subgenre": "Sword & Sorcery",
+        "bisac": "FIC009090 - FICTION / Fantasy / Sword & Sorcery",
+        "score": 0.52,
+        "chapter_coverage_pct": 60.0
+      },
+      {
+        "genre": "Thriller & Suspense",
+        "subgenre": "Psychological / Domestic Thriller",
+        "bisac": "FIC031080 - FICTION / Thrillers / Psychological",
+        "score": 0.481,
+        "chapter_coverage_pct": 73.3
+      }
+    ],
+    "prescribed_tropes": [
+      {
+        "tag": "Touch Her and You Die / Protective Lead",
+        "score": 0.81,
+        "coverage_pct": 100.0
+      },
+      {
+        "tag": "Unreliable Narrator / Amnesia",
+        "score": 0.741,
+        "coverage_pct": 95.0
+      },
+      {
+        "tag": "Found Family / Caretaker Sanctuary",
+        "score": 0.736,
+        "coverage_pct": 96.7
+      }
+    ],
+    "heat_level": "1/5 - Non-Erotic / Comedy & Platonic"
+  },
+  "pov_and_quote_trace": {
+    "detected_pov": {
+      "pov": "Second-Person POV (+3 Guest 1st-Person POV Chapters)",
+      "tense": "Present Tense",
+      "first_person_pct": 14.5,
+      "second_person_pct": 46.7,
+      "third_person_pct": 38.8,
+      "past_tense_pct": 32.6
+    },
+    "ch1_double_quote_blocks": 0,
+    "ch1_single_quote_blocks": 2,
+    "ch1_narration_samples": [
+      "Probably try and find someone strong to mooch off of.",
+      "Warhammer is not kind, not even to royalty.",
+      "Thankfully, there are plenty of demigods in need of rescuing, and their father will surely be oh so grateful, right?"
+    ]
+  },
+  "cast_and_alias_trace": [
+    {
+      "character": "Atlas",
+      "role": "Protagonist / Primary Lead",
+      "aliases_assigned": [],
+      "alias_audit": {},
+      "context_samples": [
+        "\"Ask for Atlas,\" you answer as you trace your way back out.",
+        "+++Hold onto hope+++ Appendix: Funni Sample These events are all non-Canon Atlas tries to reforge Lion's sword."
+      ]
+    },
+    {
+      "character": "Kas",
+      "role": "Core Ally / Trusted Companion",
+      "aliases_assigned": [],
+      "alias_audit": {},
+      "context_samples": []
+    },
+    {
+      "character": "Atlanta",
+      "role": "Deuteragonist / Primary Foil",
+      "aliases_assigned": [],
+      "alias_audit": {},
+      "context_samples": [
+        "Running for Atlanta You have chosen to go for Angron first.",
+        "But set up Atlanta as the ruler of the world."
+      ]
+    },
+    {
+      "character": "Ariel",
+      "role": "Arc Character (Ch 22\u201354)",
+      "aliases_assigned": [],
+      "alias_audit": {},
+      "context_samples": []
+    },
+    {
+      "character": "Karmilla",
+      "role": "Arc Character (Ch 23\u201358)",
+      "aliases_assigned": [],
+      "alias_audit": {},
+      "context_samples": [
+        "Karmilla, VIII Young Juvenile Mature current Artist is \u6d41\u661fR from pixiv Mature II Art by Mugi (Mugi49) 'VIII' has posed the stiffest resistance to any visual samples' extraction."
+      ]
+    },
+    {
+      "character": "Sanguinius",
+      "role": "Mythic / Mentioned-Only Figure",
+      "aliases_assigned": [
+        "Sangy"
+      ],
+      "alias_audit": {
+        "Sangy": {
+          "same_sentence_cooccurrence": 0,
+          "sample_evidence": []
+        }
+      },
+      "context_samples": [
+        "Sanguinius, the golden retriever-made demigod, the literal beacon of light and righteousness in the Sea that you desperately want to throw yourself at.",
+        "It is the home of Sanguinius, the one you were willing to get into keyboard duels for in your past life."
+      ]
+    },
+    {
+      "character": "Lion",
+      "role": "Core Ally / Trusted Companion",
+      "aliases_assigned": [],
+      "alias_audit": {},
+      "context_samples": [
+        "Lion, and if I'm right he's currently living alone in a forest filled with building-sized warp monsters,\" you add.",
+        "Lion El'Jonson, the unbeaten duelist of the Imperium."
+      ]
+    },
+    {
+      "character": "Orky",
+      "role": "Arc Character (Ch 46\u201354)",
+      "aliases_assigned": [],
+      "alias_audit": {},
+      "context_samples": []
+    }
+  ],
+  "unassigned_capitalized_candidates": [
+    {
+      "token": "You",
+      "hits": 24,
+      "sample": "Tears drip alongside blood, as they warily await their fate- You alone can reach them."
+    },
+    {
+      "token": "Primarch",
+      "hits": 24,
+      "sample": "Either that or having rescued at least a Primarch will buy you some goodwill to burn."
+    },
+    {
+      "token": "She",
+      "hits": 18,
+      "sample": "Isn't that so\u2026 exciting!\" She quips, breathing the last word out with corny excitement."
+    },
+    {
+      "token": "Lost",
+      "hits": 16,
+      "sample": ""
+    },
+    {
+      "token": "Terra",
+      "hits": 13,
+      "sample": "You could either try and though it out on your own, forming your own faction, or join the golden bandwagon coming at lightspeed from Terra on high."
+    },
+    {
+      "token": "Emperor",
+      "hits": 11,
+      "sample": "And then, most importantly, you'd be against the Emperor."
+    },
+    {
+      "token": "Voting",
+      "hits": 11,
+      "sample": "\u2014 Voting closed \u2014 32 voters go tell them."
+    },
+    {
+      "token": "Dice",
+      "hits": 11,
+      "sample": "\u2014 Posting Closed \u2014 2 posts Dice: 1d100 35 = 35 98 - STC database of basic terraformation tech, basic for the DAOT, that is."
+    },
+    {
+      "token": "The",
+      "hits": 9,
+      "sample": "I've told you already, if you need to keep more of your coins then do so, but by all things good stop scaring everyone like this!\" The man takes offense."
+    },
+    {
+      "token": "Rolls",
+      "hits": 8,
+      "sample": ""
+    },
+    {
+      "token": "Sea",
+      "hits": 7,
+      "sample": "Dark tendrils pry away at metal coverings, egged on by the childlike wailings filling the Sea of Souls."
+    },
+    {
+      "token": "Warhammer",
+      "hits": 6,
+      "sample": "Because you are in Warhammer 40k, what most geeks and nerds all over acknowledge as amongst the most 'scary, grimdark universes of all fiction'."
+    }
+  ],
+  "dynamic_intelligence_trace": {
+    "setting_architecture": "Far-Future Spacefaring / Grimdark Sci-Fi",
+    "power_system_tier": "Low / Hidden Supernatural",
+    "setting_scores": {
+      "Far-Future Spacefaring / Sci-Fi": 0.132,
+      "Near-Future Cyberpunk / High-Tech": 0.036,
+      "Medieval / Pre-Industrial World": 0.176,
+      "Modern Contemporary Earth": -0.017,
+      "Post-Apocalyptic / Ruined World": 0.269
+    },
+    "power_scores": {
+      "System / LitRPG / Cultivation Driven": 0.17,
+      "High Magic / Mythic & Supernatural": 0.306,
+      "Low / Hidden Supernatural": 0.371,
+      "Mundane / Zero Supernatural": 0.237
+    },
+    "worldbuilding_lexicon": [
+      {
+        "term": "Lost Primarch",
+        "mentions": 22
+      },
+      {
+        "term": "Farming Simulator",
+        "mentions": 7
+      },
+      {
+        "term": "Golden Man",
+        "mentions": 5
+      },
+      {
+        "term": "Dark House",
+        "mentions": 4
+      },
+      {
+        "term": "Space Marines",
+        "mentions": 4
+      }
+    ],
+    "discovered_themes": [
+      {
+        "concept": "Defying Fate & Changing Destiny",
+        "salience": 0.378
+      },
+      {
+        "concept": "Survival in a Hostile World",
+        "salience": 0.345
+      },
+      {
+        "concept": "Power, Ambition & Responsibility",
+        "salience": 0.299
+      },
+      {
+        "concept": "Trauma, Healing & Redemption",
+        "salience": 0.271
+      },
+      {
+        "concept": "Mercy vs. Ruthlessness",
+        "salience": 0.265
+      },
+      {
+        "concept": "Found Family & Fierce Loyalty",
+        "salience": 0.253
+      }
+    ],
+    "plot_turning_points": [
+      {
+        "chapter": 6,
+        "impact_score": 0.474,
+        "semantic_shift": 0.266,
+        "hook_snippet": "accurate parallels to black pages of real-- Well, now this is your reality.",
+        "beat_label": "Act 1: Inciting Shift"
+      },
+      {
+        "chapter": 26,
+        "impact_score": 0.501,
+        "semantic_shift": 0.259,
+        "hook_snippet": "\"Oculary observations is the reason why we found it prudent to call on you.",
+        "beat_label": "Act 2A: Rising Escalation"
+      },
+      {
+        "chapter": 40,
+        "impact_score": 0.548,
+        "semantic_shift": 0.428,
+        "hook_snippet": "I am Pompeia, but you might just call me Poppy if you feel friendly.\" With the amount of firepower these guys are lugging around at any moment, I dearly hope this won't turn into a brawl.",
+        "beat_label": "Act 2B: Midpoint Twist"
+      },
+      {
+        "chapter": 54,
+        "impact_score": 0.531,
+        "semantic_shift": 0.289,
+        "hook_snippet": "They ended their own lives, most by clawing their brains out from their nostrils.",
+        "beat_label": "Act 3: Climax Surge"
+      }
+    ],
+    "character_action_events": [
+      "[Ch 13] Atlas carried Atlanta: You sigh, as you watch Atlanta's father get handcuffed and carried to you.",
+      "[Ch 47] Atlas shielded Atlanta: \"I vote we gain the right to punch Atlas in the mouth when he inevitably becomes bothersome.\" \"Nobody asked you.\" Atlanta has shielded you from the white snowstorm."
+    ],
+    "localized_story_arcs": [
+      "Nuceria Arc (Ch 8-10)",
+      "Nostramo Arc (Ch 28-30)",
+      "Nostramo Arc (Ch 32-34)",
+      "Webway Arc (Ch 42-45)",
+      "Webway Arc (Ch 51-53)",
+      "Terra Arc (Ch 58-60)"
+    ]
+  },
+  "ending_and_arc_trace": {
+    "ending_type": "Bittersweet / Open Ending",
+    "ending_scores": {
+      "Happily Ever After (HEA)": 0.064,
+      "Series Cliffhanger / Unresolved": 0.307,
+      "Tragic / Bleak Ending": 0.241,
+      "Bittersweet / Open Ending": 0.308
+    },
+    "final_220_words_snippet": "machine begins to turn midair, up, going down and down, ending up in the sky. \"-stunt us to death!\" The rotating slabs of metal chip the stone column of the archaic bridge as they fly under one of its arches. \"BY THE EMPEROR!\" Marcus has found his voice. Even with his vox off, the pilot must have heard him. The bastard is giggling. \"By the Emperor.\" As the machine finishes its twirl of death, the marine looks back at the bridge and the way-too-small arches. \"That was close.\" 'No more unnecessary acrobatics' doesn't make it out in time. \"Hey hey hey.\" The man flips the handle, making the machine dive upwards. It returns horizontal, but upside down. He just keeps going forward, flying with his face pointed at the ground. Without his straps on. Naked. \"That's Big Toe to you, lad.\" \"Yes, sir.\" Marcus is quick to acquiesce. Marius throws up harder. This entire operation is already falling apart. \"I'm gonna drop ya in a nice spot I know.\" No, he should drop the squad where it's meant to be dropped. \"They'll have an ambush at your landing anyway, might as well show you some nice places I used to hang out with me mates.\" By the Emperor. He must work with the Eleventh. The vehicle is still upside down.",
+    "relationship_arcs": [
+      {
+        "pair": "Atlanta & Atlas",
+        "char_a": "Atlanta",
+        "char_b": "Atlas",
+        "interactions": 250,
+        "arc_type": "Hostile Friction -> Grudging Mutual Respect & Ceasefire",
+        "context_modifiers": [
+          "Early Lethal Friction",
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.06,
+        "act3_sentiment": 0.08,
+        "three_phase_story": "Early: Lowered Guard, Shared Comfort & Mutual Trust  -->  Mid: Blunt Honesty, Misunderstandings Resolved & Restraint  -->  Late: Lowered Guard, Shared Comfort & Mutual Trust"
+      },
+      {
+        "pair": "Atlas & Lion",
+        "char_a": "Atlas",
+        "char_b": "Lion",
+        "interactions": 68,
+        "arc_type": "Fracturing Bond / Growing Rift",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.31,
+        "act3_sentiment": 0.08,
+        "three_phase_story": "Early: Cautious Coexistence & Observation  -->  Mid: Lowered Guard, Shared Comfort & Mutual Trust  -->  Late: Lowered Guard, Shared Comfort & Mutual Trust"
+      },
+      {
+        "pair": "Atlas & Kas",
+        "char_a": "Atlas",
+        "char_b": "Kas",
+        "interactions": 62,
+        "arc_type": "Guarded Coexistence / Evolving Dynamic",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.27,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Lowered Guard, Shared Comfort & Mutual Trust  -->  Late: Lowered Guard, Shared Comfort & Mutual Trust"
+      },
+      {
+        "pair": "Ariel & Atlas",
+        "char_a": "Ariel",
+        "char_b": "Atlas",
+        "interactions": 30,
+        "arc_type": "Guarded Coexistence / Evolving Dynamic",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": -0.04,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Armed Friction & Guarded Hostility  -->  Late: Lowered Guard, Shared Comfort & Mutual Trust"
+      },
+      {
+        "pair": "Atlas & Karmilla",
+        "char_a": "Atlas",
+        "char_b": "Karmilla",
+        "interactions": 28,
+        "arc_type": "Guarded Coexistence / Evolving Dynamic",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.74,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Lowered Guard, Shared Comfort & Mutual Trust  -->  Late: Cautious Coexistence & Observation"
+      },
+      {
+        "pair": "Atlas & Russ",
+        "char_a": "Atlas",
+        "char_b": "Russ",
+        "interactions": 22,
+        "arc_type": "Blunt Honesty & Boundary-Setting Dynamic",
+        "context_modifiers": [
+          "Blunt Honesty / Emotional Explanation",
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.67,
+        "act3_sentiment": -0.01,
+        "three_phase_story": "Early: Cautious Coexistence & Observation  -->  Mid: Cautious Coexistence & Observation  -->  Late: Lowered Guard, Shared Comfort & Mutual Trust"
+      },
+      {
+        "pair": "Atlanta & Kas",
+        "char_a": "Atlanta",
+        "char_b": "Kas",
+        "interactions": 16,
+        "arc_type": "Deflective Front (Harsh Words, Protective Actions)",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.71,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Lowered Guard, Shared Comfort & Mutual Trust  -->  Late: Lowered Guard, Shared Comfort & Mutual Trust"
+      },
+      {
+        "pair": "Atlas & Sanguinius",
+        "char_a": "Atlas",
+        "char_b": "Sanguinius",
+        "interactions": 13,
+        "arc_type": "Protective Caretaker & Trusted Bond",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.11,
+        "act3_sentiment": 0.15,
+        "three_phase_story": "Early: Lowered Guard, Shared Comfort & Mutual Trust  -->  Mid: Cautious Coexistence & Observation  -->  Late: Cautious Coexistence & Observation"
+      },
+      {
+        "pair": "Atlas & Dante",
+        "char_a": "Atlas",
+        "char_b": "Dante",
+        "interactions": 13,
+        "arc_type": "Guarded Coexistence / Evolving Dynamic",
+        "context_modifiers": [],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.14,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Cautious Coexistence & Observation  -->  Late: Minimal direct interaction"
+      },
+      {
+        "pair": "Atlas & Orky",
+        "char_a": "Atlas",
+        "char_b": "Orky",
+        "interactions": 8,
+        "arc_type": "Deflective Front (Harsh Words, Protective Actions)",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.23,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Minimal direct interaction  -->  Late: Cautious Coexistence & Observation"
+      },
+      {
+        "pair": "Ariel & Kas",
+        "char_a": "Ariel",
+        "char_b": "Kas",
+        "interactions": 7,
+        "arc_type": "Deflective Front (Harsh Words, Protective Actions)",
+        "context_modifiers": [
+          "Blunt Honesty / Emotional Explanation",
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.92,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Cautious Coexistence & Observation  -->  Late: Cautious Coexistence & Observation"
+      },
+      {
+        "pair": "Kas & Lion",
+        "char_a": "Kas",
+        "char_b": "Lion",
+        "interactions": 7,
+        "arc_type": "Deflective Front (Harsh Words, Protective Actions)",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.61,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Cautious Coexistence & Observation  -->  Late: Cautious Coexistence & Observation"
+      },
+      {
+        "pair": "Atlanta & Lion",
+        "char_a": "Atlanta",
+        "char_b": "Lion",
+        "interactions": 7,
+        "arc_type": "Deflective Front (Harsh Words, Protective Actions)",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.46,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Cautious Coexistence & Observation  -->  Late: Cautious Coexistence & Observation"
+      },
+      {
+        "pair": "Ariel & Atlanta",
+        "char_a": "Ariel",
+        "char_b": "Atlanta",
+        "interactions": 6,
+        "arc_type": "Deflective Front (Harsh Words, Protective Actions)",
+        "context_modifiers": [
+          "Blunt Honesty / Emotional Explanation",
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.31,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Cautious Coexistence & Observation  -->  Late: Lowered Guard, Shared Comfort & Mutual Trust"
+      },
+      {
+        "pair": "Karmilla & Lion",
+        "char_a": "Karmilla",
+        "char_b": "Lion",
+        "interactions": 5,
+        "arc_type": "Deflective Front (Harsh Words, Protective Actions)",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.14,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Cautious Coexistence & Observation  -->  Late: Minimal direct interaction"
+      },
+      {
+        "pair": "Atlanta & Karmilla",
+        "char_a": "Atlanta",
+        "char_b": "Karmilla",
+        "interactions": 5,
+        "arc_type": "Guarded Coexistence / Evolving Dynamic",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.13,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Lowered Guard, Shared Comfort & Mutual Trust  -->  Late: Minimal direct interaction"
+      },
+      {
+        "pair": "Atlanta & Russ",
+        "char_a": "Atlanta",
+        "char_b": "Russ",
+        "interactions": 5,
+        "arc_type": "Patient Emotional Anchor & Trauma-Informed Trust",
+        "context_modifiers": [
+          "Blunt Honesty / Emotional Explanation",
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.08,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Minimal direct interaction  -->  Late: Cautious Coexistence & Observation"
+      },
+      {
+        "pair": "Karmilla & Kas",
+        "char_a": "Karmilla",
+        "char_b": "Kas",
+        "interactions": 4,
+        "arc_type": "Guarded Coexistence / Evolving Dynamic",
+        "context_modifiers": [],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.78,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Cautious Coexistence & Observation  -->  Late: Cautious Coexistence & Observation"
+      },
+      {
+        "pair": "Lion & Russ",
+        "char_a": "Lion",
+        "char_b": "Russ",
+        "interactions": 4,
+        "arc_type": "Protective Caretaker & Trusted Bond",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.22,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Cautious Coexistence & Observation  -->  Late: Lowered Guard, Shared Comfort & Mutual Trust"
+      },
+      {
+        "pair": "Ariel & Lion",
+        "char_a": "Ariel",
+        "char_b": "Lion",
+        "interactions": 4,
+        "arc_type": "Protective Caretaker & Trusted Bond",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.92,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Cautious Coexistence & Observation  -->  Late: Cautious Coexistence & Observation"
+      },
+      {
+        "pair": "Atlanta & Orky",
+        "char_a": "Atlanta",
+        "char_b": "Orky",
+        "interactions": 3,
+        "arc_type": "Guarded Coexistence / Evolving Dynamic",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": -0.17,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Minimal direct interaction  -->  Late: Cautious Coexistence & Observation"
+      },
+      {
+        "pair": "Kas & Russ",
+        "char_a": "Kas",
+        "char_b": "Russ",
+        "interactions": 2,
+        "arc_type": "Protective Caretaker & Trusted Bond",
+        "context_modifiers": [
+          "Lowered Guard / Shared Comfort"
+        ],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": 0.88,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Minimal direct interaction  -->  Late: Cautious Coexistence & Observation"
+      },
+      {
+        "pair": "Lion & Orky",
+        "char_a": "Lion",
+        "char_b": "Orky",
+        "interactions": 2,
+        "arc_type": "Guarded Coexistence / Evolving Dynamic",
+        "context_modifiers": [],
+        "act1_sentiment": 0.0,
+        "act3_sentiment": -0.16,
+        "three_phase_story": "Early: Minimal direct interaction  -->  Mid: Minimal direct interaction  -->  Late: Cautious Coexistence & Observation"
+      }
+    ]
+  }
+}
