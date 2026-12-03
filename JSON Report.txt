@@ -1,0 +1,1481 @@
+{
+  "_diagnostic_trace": {
+    "book_file": "Rescuing Godlings - red12.epub",
+    "cast_and_alias_trace": [
+      {
+        "alias_audit": {},
+        "aliases_assigned": [],
+        "character": "Atlas",
+        "context_samples": [
+          "\"Ask for Atlas,\" you answer as you trace your way back out.",
+          "I am Atlas, and came on my own initiative..."
+        ],
+        "role": "Protagonist / Primary Lead"
+      },
+      {
+        "alias_audit": {},
+        "aliases_assigned": [],
+        "character": "Kas",
+        "context_samples": [
+          "Atlanta, merciless as always, makes her sister Kas eat dirt by using her as a club, hitting the ground.",
+          "You focus, channeling your power for a few minutes, while Atlanta starts using her weapon to club her sister, and Kas tries to crawl towards the water."
+        ],
+        "role": "Core Ally / Trusted Companion"
+      },
+      {
+        "alias_audit": {},
+        "aliases_assigned": [],
+        "character": "Karmilla",
+        "context_samples": [
+          "\u2014 Voting closed \u2014 72 voters Sunshine \u26052/3 +Sunshine as a nickname/petname \u260527/47 Karmilla \u260529/48 Carmilla \u26055/10 Dracula \u26052/2 Echo \u26056/6 Karstein \u260512/16 \"Hello Atlanta,\" you greet her with a nod and receive one back.",
+          "\"Or, if you must be discourteous, at the very least refer to me by my given name, 'Karmilla von Karstein, the Red Queen of Darkness whom will sunder-\" Atlanta coos at her, petting her head."
+        ],
+        "role": "Core Ally / Trusted Companion"
+      },
+      {
+        "alias_audit": {
+          "Sangy": {
+            "same_sentence_cooccurrence": 0,
+            "sample_evidence": []
+          }
+        },
+        "aliases_assigned": [
+          "Sangy"
+        ],
+        "character": "Sanguinius",
+        "context_samples": [
+          "Sanguinius, the golden retriever-made demigod, the literal beacon of light and righteousness in the Sea that you desperately want to throw yourself at.",
+          "It is the home of Sanguinius, the one you were willing to get into keyboard duels for in your past life."
+        ],
+        "role": "Core Ally / Trusted Companion"
+      },
+      {
+        "alias_audit": {},
+        "aliases_assigned": [],
+        "character": "Lion",
+        "context_samples": [
+          "Lion, and if I'm right he's currently living alone in a forest filled with building-sized warp monsters,\" you add.",
+          "Others also need our help.\" Lion +\"Maybe?"
+        ],
+        "role": "Core Ally / Trusted Companion"
+      },
+      {
+        "alias_audit": {},
+        "aliases_assigned": [],
+        "character": "Atlanta",
+        "context_samples": [
+          "Running for Atlanta You have chosen to go for Angron first.",
+          "But set up Atlanta as the ruler of the world."
+        ],
+        "role": "Deuteragonist / Primary Foil"
+      },
+      {
+        "alias_audit": {
+          "Phersy": {
+            "same_sentence_cooccurrence": 0,
+            "sample_evidence": []
+          }
+        },
+        "aliases_assigned": [
+          "Phersy"
+        ],
+        "character": "Phersephone",
+        "context_samples": [
+          "After all, he always eagerly awaits news of Phersephone 's Amazons.",
+          "cancerous pimple growing on your back?\" Phersephone asks."
+        ],
+        "role": "Major Recurring Cast"
+      },
+      {
+        "alias_audit": {},
+        "aliases_assigned": [],
+        "character": "Ariel",
+        "context_samples": [
+          "'Who dares summon me, the Shark God Witch Ariel?' She bites out, barely containing her wrath.",
+          "Part of it is intended for you, while the rest is a rather courteous, if strongly felt message to Ariel, the Shark God Witch."
+        ],
+        "role": "Major Recurring Cast"
+      }
+    ],
+    "chapters_scanned": 42,
+    "distinctive_book_vocabulary": [
+      {
+        "tfidf_sum": 3.36,
+        "word": "poppy"
+      },
+      {
+        "tfidf_sum": 3.25,
+        "word": "phersy"
+      },
+      {
+        "tfidf_sum": 2.83,
+        "word": "asks"
+      },
+      {
+        "tfidf_sum": 2.74,
+        "word": "karmilla"
+      },
+      {
+        "tfidf_sum": 2.35,
+        "word": "ghura"
+      },
+      {
+        "tfidf_sum": 2.17,
+        "word": "morty"
+      },
+      {
+        "tfidf_sum": 2.06,
+        "word": "russ"
+      },
+      {
+        "tfidf_sum": 1.86,
+        "word": "sunshine"
+      },
+      {
+        "tfidf_sum": 1.78,
+        "word": "angel"
+      },
+      {
+        "tfidf_sum": 1.76,
+        "word": "fulgrim"
+      },
+      {
+        "tfidf_sum": 1.73,
+        "word": "door"
+      },
+      {
+        "tfidf_sum": 1.72,
+        "word": "phersephone"
+      },
+      {
+        "tfidf_sum": 1.59,
+        "word": "okay"
+      },
+      {
+        "tfidf_sum": 1.44,
+        "word": "ariel"
+      },
+      {
+        "tfidf_sum": 1.44,
+        "word": "demons"
+      },
+      {
+        "tfidf_sum": 1.41,
+        "word": "emperor"
+      },
+      {
+        "tfidf_sum": 1.35,
+        "word": "webway"
+      },
+      {
+        "tfidf_sum": 1.34,
+        "word": "sangy"
+      }
+    ],
+    "dynamic_intelligence_trace": {
+      "character_action_events": [
+        "Ch 30: Karmilla betrayed Atlas"
+      ],
+      "discovered_themes": [
+        {
+          "concept": "Survival in a Hostile World",
+          "salience": 0.331
+        },
+        {
+          "concept": "Defying Fate & Changing Destiny",
+          "salience": 0.315
+        },
+        {
+          "concept": "Trauma, Healing & Redemption",
+          "salience": 0.226
+        },
+        {
+          "concept": "Identity & Reincarnation",
+          "salience": 0.217
+        },
+        {
+          "concept": "Mercy vs. Ruthlessness",
+          "salience": 0.187
+        },
+        {
+          "concept": "Found Family & Fierce Loyalty",
+          "salience": 0.16
+        }
+      ],
+      "localized_story_arcs": [
+        "Rescue / Extraction Mission (Ch 8-10, peak 0.349)",
+        "Siege / Full-Scale War Arc (Ch 40-42, peak 0.373)"
+      ],
+      "plot_turning_points": [
+        {
+          "beat_label": "Act 1: Inciting Shift",
+          "chapter": 9,
+          "hook_snippet": "You have gotten access to the Webway, and a reliable guide.",
+          "impact_score": 0.649,
+          "semantic_shift": 0.713
+        },
+        {
+          "beat_label": "Act 2A: Rising Escalation",
+          "chapter": 17,
+          "hook_snippet": "Crashlanding to Baal From the Lion's eyes My claws grip the steering wheel, and inside the gauntlets, they turn white from the nausea-inducing levels of bone-deep anxiety I struggle with.",
+          "impact_score": 0.473,
+          "semantic_shift": 0.254
+        },
+        {
+          "beat_label": "Act 2B: Midpoint Twist",
+          "chapter": 31,
+          "hook_snippet": "Prospering over Prospero II, elevtric boogaloo There's one thing I have always done.",
+          "impact_score": 0.522,
+          "semantic_shift": 0.345
+        },
+        {
+          "beat_label": "Act 3: Climax Surge",
+          "chapter": 41,
+          "hook_snippet": "Up in the Mountains of Medusa Gusts of wind howl past, making my hair fly.",
+          "impact_score": 0.473,
+          "semantic_shift": 0.253
+        }
+      ],
+      "power_scores": {
+        "High Magic / Mythic & Supernatural": 0.267,
+        "Low / Hidden Supernatural": 0.349,
+        "Mundane / Zero Supernatural": 0.233,
+        "System / LitRPG / Cultivation Driven": 0.176
+      },
+      "power_system_tier": "Low / Hidden Supernatural",
+      "setting_architecture": "Far-Future Spacefaring / Grimdark Sci-Fi",
+      "setting_scores": {
+        "Far-Future Spacefaring / Sci-Fi": 0.132,
+        "Medieval / Pre-Industrial World": 0.187,
+        "Modern Contemporary Earth": 0.006,
+        "Near-Future Cyberpunk / High-Tech": 0.034,
+        "Post-Apocalyptic / Ruined World": 0.281
+      },
+      "worldbuilding_lexicon": [
+        {
+          "mentions": 23,
+          "term": "Lost Primarch"
+        },
+        {
+          "mentions": 23,
+          "term": "Farming Simulator"
+        },
+        {
+          "mentions": 22,
+          "term": "Space Marines"
+        },
+        {
+          "mentions": 19,
+          "term": "Sea of Souls"
+        },
+        {
+          "mentions": 18,
+          "term": "High Gothic"
+        },
+        {
+          "mentions": 16,
+          "term": "Farming Sim"
+        },
+        {
+          "mentions": 15,
+          "term": "Death Guard"
+        },
+        {
+          "mentions": 15,
+          "term": "Nova Cannon"
+        },
+        {
+          "mentions": 15,
+          "term": "High Priestess of Cornburgs"
+        },
+        {
+          "mentions": 14,
+          "term": "Chaos Gods"
+        },
+        {
+          "mentions": 13,
+          "term": "Blood Angels"
+        },
+        {
+          "mentions": 12,
+          "term": "Old Ones"
+        }
+      ]
+    },
+    "ending_and_arc_trace": {
+      "ending_scores": {
+        "Bittersweet / Open Ending": 0.252,
+        "Happily Ever After (HEA)": 0.206,
+        "Series Cliffhanger / Unresolved": 0.205,
+        "Tragic / Bleak Ending": 0.172
+      },
+      "ending_type": "Ongoing / Unresolved Arc (Bittersweet / Open Ending)",
+      "final_220_words_snippet": "think about xenos vessels after encountering a few and now have properly seized some? Someday, I hope to have tea with you. A day where you aren't trying any power plays, a day with no worries, you and me. I wish to spend time with you. The you at her most honest and straightforward. How have you been finding your newest sisters like? i know Russ is the problem child right now but how about the newbies Thank Kas for commanding the fleet, ask if her needs are addressed or if she has any ideas for a new ship class- commercial or military - that she could blueprint either for Phersy to look into (Phersy would love a civilian ship design) or for Metallica. Talk about her hosting a regular meal (tea-time?) with her; Atlas needs to make an effort to reach out and maintain relationships more. Talk about Xenos vessels and their crazy capabilities- from Vortex bombs to Eldar ghost-trickery to Necron regenerating hull and teleportation. Then ask about her relationship with her sisters from her point of view. Atlas should be carefull. That woman could decide to give his mother grandchildren to dot on and he would have no say in it. Also he should spend more time with her. She is, compared to her sisters, somewhat sane.",
+      "relationship_arcs": [
+        {
+          "act1_sentiment": -0.02,
+          "act3_sentiment": 0.26,
+          "arc_type": "Complex / High-Tension Dynamic",
+          "pair": "Atlanta & Kas"
+        },
+        {
+          "act1_sentiment": 0.06,
+          "act3_sentiment": 0.22,
+          "arc_type": "Steady Bond / Loyal Partners",
+          "pair": "Atlanta & Lion"
+        },
+        {
+          "act1_sentiment": 0.04,
+          "act3_sentiment": 0.34,
+          "arc_type": "Complex / High-Tension Dynamic",
+          "pair": "Atlanta & Karmilla"
+        },
+        {
+          "act1_sentiment": 0.06,
+          "act3_sentiment": 0.08,
+          "arc_type": "Complex / High-Tension Dynamic",
+          "pair": "Atlanta & Atlas"
+        },
+        {
+          "act1_sentiment": 0.25,
+          "act3_sentiment": 0.22,
+          "arc_type": "Steady Bond / Loyal Partners",
+          "pair": "Atlas & Sanguinius"
+        },
+        {
+          "act1_sentiment": -0.03,
+          "act3_sentiment": 0.39,
+          "arc_type": "Complex / High-Tension Dynamic",
+          "pair": "Karmilla & Lion"
+        }
+      ]
+    },
+    "genre_and_subgenre_trace": {
+      "heat_level": "3/5 - Moderate / Sensual",
+      "near_miss_genres": [
+        {
+          "chapter_coverage_pct": 69.0,
+          "genre": "Drama / Tragedy",
+          "score": 0.487
+        },
+        {
+          "chapter_coverage_pct": 35.7,
+          "genre": "Science Fiction",
+          "score": 0.443
+        },
+        {
+          "chapter_coverage_pct": 88.1,
+          "genre": "Contemporary / Realistic Fiction",
+          "score": 0.373
+        },
+        {
+          "chapter_coverage_pct": 31.0,
+          "genre": "Romance",
+          "score": 0.371
+        }
+      ],
+      "prescribed_genres": [
+        {
+          "chapter_coverage_pct": 88.1,
+          "genre": "Horror",
+          "score": 0.737
+        },
+        {
+          "chapter_coverage_pct": 92.9,
+          "genre": "Thriller & Suspense",
+          "score": 0.553
+        },
+        {
+          "chapter_coverage_pct": 54.8,
+          "genre": "Fantasy",
+          "score": 0.526
+        },
+        {
+          "chapter_coverage_pct": 35.7,
+          "genre": "Science Fiction",
+          "score": 0.583
+        },
+        {
+          "chapter_coverage_pct": 31.0,
+          "genre": "Romance",
+          "score": 0.371
+        },
+        {
+          "chapter_coverage_pct": 33.3,
+          "genre": "Comedy / Satire",
+          "score": 0.368
+        }
+      ],
+      "prescribed_subgenres": [
+        {
+          "bisac": "FIC015010 - FICTION / Gothic",
+          "chapter_coverage_pct": 88.1,
+          "genre": "Horror",
+          "score": 0.65,
+          "subgenre": "Gothic / Psychological Horror"
+        },
+        {
+          "bisac": "FIC009010 - FICTION / Fantasy / Dark Fantasy",
+          "chapter_coverage_pct": 83.3,
+          "genre": "Fantasy",
+          "score": 0.597,
+          "subgenre": "Dark Fantasy / Grimdark"
+        },
+        {
+          "bisac": "FIC019000 - FICTION / Literary",
+          "chapter_coverage_pct": 76.2,
+          "genre": "Literary Fiction",
+          "score": 0.581,
+          "subgenre": "Philosophical / Psychological"
+        },
+        {
+          "bisac": "FIC009090 - FICTION / Fantasy / Sword & Sorcery",
+          "chapter_coverage_pct": 71.4,
+          "genre": "Fantasy",
+          "score": 0.533,
+          "subgenre": "Sword & Sorcery"
+        },
+        {
+          "bisac": "FIC009020 - FICTION / Fantasy / Epic",
+          "chapter_coverage_pct": 42.9,
+          "genre": "Fantasy",
+          "score": 0.474,
+          "subgenre": "High / Epic Fantasy"
+        },
+        {
+          "bisac": "FIC028070 - FICTION / Science Fiction / Apocalyptic",
+          "chapter_coverage_pct": 38.1,
+          "genre": "Science Fiction",
+          "score": 0.458,
+          "subgenre": "Dystopian / Post-Apocalyptic"
+        }
+      ],
+      "prescribed_tropes": [
+        {
+          "coverage_pct": 100.0,
+          "score": 0.759,
+          "tag": "Touch Her and You Die / Protective Lead"
+        },
+        {
+          "coverage_pct": 97.6,
+          "score": 0.749,
+          "tag": "Slow Burn Romance"
+        },
+        {
+          "coverage_pct": 92.9,
+          "score": 0.714,
+          "tag": "Grumpy x Sunshine"
+        },
+        {
+          "coverage_pct": 75.0,
+          "score": 0.68,
+          "tag": "Found Family / Ensemble Cast"
+        }
+      ]
+    },
+    "ip_and_frontmatter_trace": {
+      "beginning_tags_found": [
+        "In-Progress",
+        "comedy",
+        "warhammer40k",
+        "tallgals",
+        "youdontneedtoknowthelore",
+        "psykermc",
+        "trauma",
+        "longstory",
+        "fun",
+        "primarch",
+        "primarchs",
+        "adventure",
+        "femaleprimarchs"
+      ],
+      "classification": "Fanfiction of Single IP (Warhammer 40k)",
+      "detected_franchises": [
+        {
+          "distinct_markers": 12,
+          "ip": "Warhammer 40k",
+          "parent": "Warhammer",
+          "total_hits": 94
+        }
+      ],
+      "raw_header_preview": "Rescuing Godlings\nby\nred12\nStatus:\nIn-Progress\nPublished:\n2024-10-01\nUpdated:\n2026-11-17\nPackaged:\n2026-11-18 00:32:51\nRating:\nmature\nChapters:\n56\nWords:\n971,156\nPublisher:\nfiction.live\nSummary:\nIf you were reborn in hell, what would you do? Probably try and find someone strong to mooch off of.\nYou are a prince. Seems good, right? Wrong. Warhammer is not kind, not even to royalty. Thankfully, there are plenty of demigods in need of rescuing, and their father will surely be oh so grateful, right?\nTags:\ncomedy, warhammer40k, tallgals, youdontneed",
+      "series_status": "Standalone"
+    },
+    "pov_and_quote_trace": {
+      "ch1_double_quote_blocks": 85,
+      "ch1_narration_samples": [
+        "Goodbye, Home Charadon, Ultima Segmentum, 797.M30 The stars twinkling above are cast in a dome of darkness.",
+        "But this blackness does not stay in its corner, far above the rest of creation.",
+        "It continues downward, seamlessly reaching everything else."
+      ],
+      "ch1_single_quote_blocks": 19,
+      "detected_pov": {
+        "first_person_pct": 23.9,
+        "past_tense_pct": 27.6,
+        "pov": "Second-Person POV (+10 Guest 1st-Person POV Chapters)",
+        "second_person_pct": 43.0,
+        "tense": "Present Tense",
+        "third_person_pct": 33.2
+      }
+    },
+    "total_chapters_in_book": 42,
+    "unassigned_capitalized_candidates": [
+      {
+        "hits": 24,
+        "sample": "Tears drip alongside blood, as they warily await their fate- You alone can reach them.",
+        "token": "You"
+      },
+      {
+        "hits": 24,
+        "sample": "Either that or having rescued at least a Primarch will buy you some goodwill to burn.",
+        "token": "Primarch"
+      },
+      {
+        "hits": 18,
+        "sample": "Isn't that so\u2026 exciting!\" She quips, breathing the last word out with corny excitement.",
+        "token": "She"
+      },
+      {
+        "hits": 16,
+        "sample": "",
+        "token": "Lost"
+      },
+      {
+        "hits": 13,
+        "sample": "You could either try and though it out on your own, forming your own faction, or join the golden bandwagon coming at lightspeed from Terra on high.",
+        "token": "Terra"
+      },
+      {
+        "hits": 11,
+        "sample": "And then, most importantly, you'd be against the Emperor.",
+        "token": "Emperor"
+      },
+      {
+        "hits": 11,
+        "sample": "\u2014 Voting closed \u2014 32 voters go tell them.",
+        "token": "Voting"
+      },
+      {
+        "hits": 11,
+        "sample": "\u2014 Posting Closed \u2014 2 posts Dice: 1d100 35 = 35 98 - STC database of basic terraformation tech, basic for the DAOT, that is.",
+        "token": "Dice"
+      },
+      {
+        "hits": 9,
+        "sample": "Goodbye, Home Charadon, Ultima Segmentum, 797.M30 The stars twinkling above are cast in a dome of darkness.",
+        "token": "The"
+      },
+      {
+        "hits": 8,
+        "sample": "",
+        "token": "Rolls"
+      },
+      {
+        "hits": 7,
+        "sample": "Dark tendrils pry away at metal coverings, egged on by the childlike wailings filling the Sea of Souls.",
+        "token": "Sea"
+      },
+      {
+        "hits": 7,
+        "sample": "Because you are in Warhammer 40k, what most geeks and nerds all over acknowledge as amongst the most 'scary, grimdark universes of all fiction'.",
+        "token": "Warhammer"
+      }
+    ]
+  },
+  "_reasoning_text": "====================================================================\nBOOK INTELLIGENCE ENGINE - IN-DEPTH LOGIC & REASONING AUDIT\n====================================================================\n\n WHERE & ORIGIN (IP, Universe & World Architecture)\n--------------------------------------------------------------------\nIP Classification: Fanfiction of Single IP (Warhammer 40k)\nSeries Status:     Standalone\n  -> WHY IP MATCHED: 'Warhammer 40k' matched 12 unique Tier-1 markers (94 total mentions across book).\nFront-Matter Tags (13): In-Progress, comedy, warhammer40k, tallgals, youdontneedtoknowthelore, psykermc, trauma, longstory, fun, primarch, primarchs, adventure, femaleprimarchs\nSetting Architecture: Far-Future Spacefaring / Grimdark Sci-Fi\n  -> WHY SETTING: Post-Apocalyptic / Ruined World: 0.281 | Medieval / Pre-Industrial World: 0.187 | Far-Future Spacefaring / Sci-Fi: 0.132\nPower / Magic Tier:   Low / Hidden Supernatural\n  -> WHY POWER TIER: Low / Hidden Supernatural: 0.349 | High Magic / Mythic & Supernatural: 0.267\nDiscovered World Lexicon: Lost Primarch (23x), Farming Simulator (23x), Space Marines (22x), Sea of Souls (19x), High Gothic (18x), Farming Sim (16x), Death Guard (15x), Nova Cannon (15x), High Priestess of Cornburgs (15x), Chaos Gods (14x)\n\n WHAT & WHY (Genre, Subgenre, Trope, Heat & Warning Logic)\n--------------------------------------------------------------------\nPrimary Genre: Horror (Score: 0.737, Active in 88.1% of chapters)\nPrimary Genre: Thriller & Suspense (Score: 0.553, Active in 92.9% of chapters)\nPrimary Genre: Fantasy (Score: 0.526, Active in 54.8% of chapters)\nPrimary Genre: Science Fiction (Score: 0.583, Active in 35.7% of chapters)\nPrimary Genre: Romance (Score: 0.371, Active in 31.0% of chapters)\nPrimary Genre: Comedy / Satire (Score: 0.368, Active in 33.3% of chapters)\n  -> WHY OTHERS EXCLUDED: Drama / Tragedy (0.487), Contemporary / Realistic Fiction (0.373), Action & Adventure (0.354)\n\nTop Subgenres (Dynamic Z-Score Filtered):\n  - Gothic / Psychological Horror [Horror]: Score 0.65 (88.1% coverage) | BISAC: FIC015010 - FICTION / Gothic\n  - Dark Fantasy / Grimdark [Fantasy]: Score 0.597 (83.3% coverage) | BISAC: FIC009010 - FICTION / Fantasy / Dark Fantasy\n  - Philosophical / Psychological [Literary Fiction]: Score 0.581 (76.2% coverage) | BISAC: FIC019000 - FICTION / Literary\n  - Sword & Sorcery [Fantasy]: Score 0.533 (71.4% coverage) | BISAC: FIC009090 - FICTION / Fantasy / Sword & Sorcery\n  - High / Epic Fantasy [Fantasy]: Score 0.474 (42.9% coverage) | BISAC: FIC009020 - FICTION / Fantasy / Epic\n  - Dystopian / Post-Apocalyptic [Science Fiction]: Score 0.458 (38.1% coverage) | BISAC: FIC028070 - FICTION / Science Fiction / Apocalyptic\n\nTop Tropes & Narrative Signals:\n  - Touch Her and You Die / Protective Lead: Score 0.759 (Detected in 100.0% of chapters)\n  - Slow Burn Romance: Score 0.749 (Detected in 97.6% of chapters)\n  - Grumpy x Sunshine: Score 0.714 (Detected in 92.9% of chapters)\n  - Found Family / Ensemble Cast: Score 0.68 (Detected in 75.0% of chapters)\n\nHeat / Spice Level: 3/5 - Moderate / Sensual\nContent Warnings Triggered: Strong Profanity (0.813), Graphic Violence & Gore (Dark Comedy / Stylized) (0.616), Death & Grief (0.523), Abuse & Trauma (0.512)\nSemantic Themes Ranked: Survival in a Hostile World (0.331), Defying Fate & Changing Destiny (0.315), Trauma, Healing & Redemption (0.226), Identity & Reincarnation (0.217), Mercy vs. Ruthlessness (0.187)\n\n WHO (Character Graph Roles, Aliases, Relationships & POV)\n--------------------------------------------------------------------\nNarrative POV & Tense: Second-Person POV (+10 Guest 1st-Person POV Chapters) | Present Tense (1st: 23.9%, 2nd: 43.0%, 3rd: 33.2%)\nCast Structure:        Multi-POV / Ensemble (28 focal leads)\n  - Atlas -> Role: [Protagonist / Primary Lead] | Mentions: 244 | Span: Ch 3\u201342 (88.1% chaps) | Centrality: 267\n    WHY: No aliases merged\n  - Kas -> Role: [Core Ally / Trusted Companion] | Mentions: 157 | Span: Ch 6\u201342 (88.1% chaps) | Centrality: 267\n    WHY: No aliases merged\n  - Karmilla -> Role: [Core Ally / Trusted Companion] | Mentions: 139 | Span: Ch 10\u201342 (73.8% chaps) | Centrality: 241\n    WHY: No aliases merged\n  - Sanguinius -> Role: [Core Ally / Trusted Companion] | Mentions: 119 | Span: Ch 1\u201342 (57.1% chaps) | Centrality: 169\n    WHY: Merged aliases ['Sangy'] (0 same-sentence collisions)\n  - Lion -> Role: [Core Ally / Trusted Companion] | Mentions: 112 | Span: Ch 2\u201342 (83.3% chaps) | Centrality: 251\n    WHY: No aliases merged\n  - Atlanta -> Role: [Deuteragonist / Primary Foil] | Mentions: 98 | Span: Ch 3\u201342 (95.2% chaps) | Centrality: 273\n    WHY: No aliases merged\n  - Phersephone -> Role: [Major Recurring Cast] | Mentions: 85 | Span: Ch 8\u201341 (71.4% chaps) | Centrality: 233\n    WHY: Merged aliases ['Phersy'] (0 same-sentence collisions)\n  - Ariel -> Role: [Major Recurring Cast] | Mentions: 68 | Span: Ch 7\u201342 (61.9% chaps) | Centrality: 200\n    WHY: No aliases merged\n\nRelationship Dynamics & Act 1 -> Act 3 Sentiment Shifts:\n  - Atlanta & Kas: Complex / High-Tension Dynamic (Act 1 sentiment: -0.02 -> Act 3: 0.26)\n  - Atlanta & Lion: Steady Bond / Loyal Partners (Act 1 sentiment: 0.06 -> Act 3: 0.22)\n  - Atlanta & Karmilla: Complex / High-Tension Dynamic (Act 1 sentiment: 0.04 -> Act 3: 0.34)\n  - Atlanta & Atlas: Complex / High-Tension Dynamic (Act 1 sentiment: 0.06 -> Act 3: 0.08)\n  - Atlas & Sanguinius: Steady Bond / Loyal Partners (Act 1 sentiment: 0.25 -> Act 3: 0.22)\n  - Karmilla & Lion: Complex / High-Tension Dynamic (Act 1 sentiment: -0.03 -> Act 3: 0.39)\n\nScene-Level POV Switches Detected (24 chapters):\n  - Ch 1 [Mid-Chapter Shift: Atlas (2nd) -> Atlas (3rd)]\n  - Ch 3 [Mid-Chapter Shift: Atlas (2nd) -> Guest Narrator (1st) -> Atlas (2nd)]\n  - Ch 8 [Mid-Chapter Shift: Guest Narrator (1st) -> Atlanta (1st) -> Atlanta (3rd) -> Kas (1st)]\n  - Ch 11 [Mid-Chapter Shift: Atlas (2nd) -> Guest Narrator (1st) -> Atlanta (1st) -> Atlas (3rd) -> Karmilla (3rd) -> Karmilla (1st) -> Guest Narrator (1st) -> Karmilla (3rd) -> Phersephone (1st) -> Kas (1st) -> Atlanta (1st) -> Atlas (3rd) -> Atlanta (3rd) -> Atlas (2nd)]\n  - Ch 13 [Mid-Chapter Shift: Lion (3rd) -> Atlas (2nd) -> Karmilla (3rd) -> Atlas (2nd)]\n  - Ch 15 [Mid-Chapter Shift: Atlas (2nd) -> Guest Narrator (1st) -> Atlanta (1st) -> Guest Narrator (1st) -> Atlas (3rd) -> Guest Narrator (1st) -> Atlanta (1st)]\n  - Ch 16 [Mid-Chapter Shift: Guest Narrator (1st) -> Sanguinius (1st) -> Atlas (2nd)]\n  - Ch 17 [Mid-Chapter Shift: Lion (1st) -> Atlas (2nd)]\n  - Ch 18 [Mid-Chapter Shift: Lion (3rd) -> Atlas (2nd)]\n  - Ch 19 [Mid-Chapter Shift: Atlas (2nd) -> Kas (1st) -> Atlas (2nd) -> Guest Narrator (1st) -> Atlanta (1st) -> Karmilla (3rd) -> Kas (1st) -> Lion (1st) -> Atlanta (3rd) -> Atlas (3rd) -> Guest Narrator (1st) -> Atlas (3rd) -> Phersephone (3rd) -> Atlas (2nd) -> Guest Narrator (1st) -> Atlas (2nd) -> Atlanta (1st) -> Atlas (2nd)]\n  - Ch 20 [Mid-Chapter Shift: Atlas (2nd) -> Guest Narrator (1st) -> Atlas (2nd) -> Guest Narrator (1st) -> Atlas (2nd)]\n  - Ch 22 [Mid-Chapter Shift: Atlanta (1st) -> Guest Narrator (1st) -> Sanguinius (1st) -> Guest Narrator (1st) -> Atlas (3rd) -> Kas (1st) -> Guest Narrator (1st) -> Atlanta (1st) -> Atlas (3rd) -> Kas (3rd) -> Atlanta (3rd)]\n\nCharacter Action Events Extracted (1): Ch 30: Karmilla betrayed Atlas\nLocalized Contiguous Story Arcs: Rescue / Extraction Mission (Ch 8-10, peak 0.349), Siege / Full-Scale War Arc (Ch 40-42, peak 0.373)\n\n WHEN & HOW (Plot Turning Points, Pacing & Ending Resolution)\n--------------------------------------------------------------------\nAuthor Voice & Prose: Balanced Narrative Prose | Varied Natural Rhythm (Modifiers: 14.4%, Vocab Richness: 27.42)\nPacing & Readability: Balanced / Steady Pacing (Reader-Voted Quest Format) | Dialogue: 30.8% | Grade: 21.6 (Mature / Adult Genre Fiction (18+ Themes))\n  - Act 1: Inciting Shift (Chapter 9): Impact 0.649 (Semantic Shift: 0.713)\n    SCENE EVIDENCE: \"You have gotten access to the Webway, and a reliable guide....\"\n  - Act 2A: Rising Escalation (Chapter 17): Impact 0.473 (Semantic Shift: 0.254)\n    SCENE EVIDENCE: \"Crashlanding to Baal From the Lion's eyes My claws grip the steering wheel, and inside the gauntlets, they turn white from the nausea-induci...\"\n  - Act 2B: Midpoint Twist (Chapter 31): Impact 0.522 (Semantic Shift: 0.345)\n    SCENE EVIDENCE: \"Prospering over Prospero II, elevtric boogaloo There's one thing I have always done....\"\n  - Act 3: Climax Surge (Chapter 41): Impact 0.473 (Semantic Shift: 0.253)\n    SCENE EVIDENCE: \"Up in the Mountains of Medusa Gusts of wind howl past, making my hair fly....\"\n\nEnding Classification: Ongoing / Unresolved Arc (Bittersweet / Open Ending) (Final scene sentiment: 0.977)\n  -> WHY ENDING: Happily Ever After (HEA): 0.206 | Series Cliffhanger / Unresolved: 0.205 | Tragic / Bleak Ending: 0.172 | Bittersweet / Open Ending: 0.252\n\n CROSS-MODULE CONSENSUS REFINEMENTS (BLACKBOARD REFEREE)\n--------------------------------------------------------------------\nCanonical Book DNA: Fanfiction of Single IP (Warhammer 40k) | Horror / Thriller & Suspense / Fantasy | Far-Future Spacefaring / Grimdark Sci-Fi | Balanced Narrative Prose | Ongoing / Unresolved Arc (Bittersweet / Open Ending)\n  * [Loop 1 - IP->Genre] Boosted Science Fiction (0.443 -> 0.583) via spacefaring IP/lexicon.\n  * [Loop 1 - IP->Setting] Refined Setting to 'Far-Future Spacefaring / Grimdark Sci-Fi'.\n  * [Loop 1 - IP->Subgenre] Removed false 'Haunted House' subgenre (warp/sci-fi context).\n  * [Loop 2 - Tags->Genre] Promoted 'Comedy / Satire' (0.368) via author front-matter tag 'comedy'.\n  * [Loop 3 - Consensus->Cast] Upgraded Kas to 'Core Ally / Trusted Companion' (net bond 0.26).\n  * [Loop 3 - Consensus->Cast] Overruled isolated hostile outlier on Karmilla; net positive bond (0.36) confirms 'Core Ally / Trusted Companion'.\n  * [Loop 3 - Consensus->Cast] Upgraded Sanguinius to 'Core Ally / Trusted Companion' (net bond 0.22).\n  * [Loop 3 - Consensus->Cast] Upgraded Lion to 'Core Ally / Trusted Companion' (net bond 0.3).\n  * [Loop 4 - Graph->Trope] Added 'Found Family / Ensemble Cast' from multi-character loyal bonds.\n  * [Loop 5 - Format->Pacing] Annotated pacing for Interactive Reader-Voted Quest structure.\n  * [Loop 6 - Mood->Warning] Qualified Violence warning with Dark Comedy / Stylized context.\n  * [Loop 7 - Power/Tags->Subgenre] Filtered false 'Urban Fantasy' due to cosmic/psyker tags.\n  * [Loop 8 - Status->Ending] Refined ending to 'Ongoing / Unresolved Arc (Bittersweet / Open Ending)' (In-Progress status + close cliffhanger score 0.205).\n  * [Loop 9 - Prose/Warnings->Age] Calibrated audience band to 'Mature / Adult Genre Fiction (18+ Themes)'.",
+  "all_genre_scores": {
+    "Action & Adventure": {
+      "chapter_coverage_pct": 19.0,
+      "score": 0.354
+    },
+    "Comedy / Satire": {
+      "chapter_coverage_pct": 33.3,
+      "score": 0.368
+    },
+    "Contemporary / Realistic Fiction": {
+      "chapter_coverage_pct": 88.1,
+      "score": 0.373
+    },
+    "Drama / Tragedy": {
+      "chapter_coverage_pct": 69.0,
+      "score": 0.487
+    },
+    "Fantasy": {
+      "chapter_coverage_pct": 54.8,
+      "score": 0.526
+    },
+    "Historical Fiction": {
+      "chapter_coverage_pct": 21.4,
+      "score": 0.25
+    },
+    "Horror": {
+      "chapter_coverage_pct": 88.1,
+      "score": 0.737
+    },
+    "Literary Fiction": {
+      "chapter_coverage_pct": 66.7,
+      "score": 0.264
+    },
+    "Mystery": {
+      "chapter_coverage_pct": 4.8,
+      "score": 0.171
+    },
+    "Romance": {
+      "chapter_coverage_pct": 31.0,
+      "score": 0.371
+    },
+    "Science Fiction": {
+      "chapter_coverage_pct": 35.7,
+      "score": 0.443
+    },
+    "Thriller & Suspense": {
+      "chapter_coverage_pct": 92.9,
+      "score": 0.553
+    }
+  },
+  "canonical_book_dna": "Fanfiction of Single IP (Warhammer 40k) | Horror / Thriller & Suspense / Fantasy | Far-Future Spacefaring / Grimdark Sci-Fi | Balanced Narrative Prose | Ongoing / Unresolved Arc (Bittersweet / Open Ending)",
+  "consensus_refinement_logs": [
+    "[Loop 1 - IP->Genre] Boosted Science Fiction (0.443 -> 0.583) via spacefaring IP/lexicon.",
+    "[Loop 1 - IP->Setting] Refined Setting to 'Far-Future Spacefaring / Grimdark Sci-Fi'.",
+    "[Loop 1 - IP->Subgenre] Removed false 'Haunted House' subgenre (warp/sci-fi context).",
+    "[Loop 2 - Tags->Genre] Promoted 'Comedy / Satire' (0.368) via author front-matter tag 'comedy'.",
+    "[Loop 3 - Consensus->Cast] Upgraded Kas to 'Core Ally / Trusted Companion' (net bond 0.26).",
+    "[Loop 3 - Consensus->Cast] Overruled isolated hostile outlier on Karmilla; net positive bond (0.36) confirms 'Core Ally / Trusted Companion'.",
+    "[Loop 3 - Consensus->Cast] Upgraded Sanguinius to 'Core Ally / Trusted Companion' (net bond 0.22).",
+    "[Loop 3 - Consensus->Cast] Upgraded Lion to 'Core Ally / Trusted Companion' (net bond 0.3).",
+    "[Loop 4 - Graph->Trope] Added 'Found Family / Ensemble Cast' from multi-character loyal bonds.",
+    "[Loop 5 - Format->Pacing] Annotated pacing for Interactive Reader-Voted Quest structure.",
+    "[Loop 6 - Mood->Warning] Qualified Violence warning with Dark Comedy / Stylized context.",
+    "[Loop 7 - Power/Tags->Subgenre] Filtered false 'Urban Fantasy' due to cosmic/psyker tags.",
+    "[Loop 8 - Status->Ending] Refined ending to 'Ongoing / Unresolved Arc (Bittersweet / Open Ending)' (In-Progress status + close cliffhanger score 0.205).",
+    "[Loop 9 - Prose/Warnings->Age] Calibrated audience band to 'Mature / Adult Genre Fiction (18+ Themes)'."
+  ],
+  "content_warnings": [
+    {
+      "coverage_pct": 92.9,
+      "score": 0.813,
+      "tag": "Strong Profanity"
+    },
+    {
+      "coverage_pct": 76.2,
+      "score": 0.616,
+      "tag": "Graphic Violence & Gore (Dark Comedy / Stylized)"
+    },
+    {
+      "coverage_pct": 88.1,
+      "score": 0.523,
+      "tag": "Death & Grief"
+    },
+    {
+      "coverage_pct": 81.0,
+      "score": 0.512,
+      "tag": "Abuse & Trauma"
+    }
+  ],
+  "dynamic_intelligence": {
+    "character_action_events": [
+      "Ch 30: Karmilla betrayed Atlas"
+    ],
+    "discovered_themes": [
+      {
+        "concept": "Survival in a Hostile World",
+        "salience": 0.331
+      },
+      {
+        "concept": "Defying Fate & Changing Destiny",
+        "salience": 0.315
+      },
+      {
+        "concept": "Trauma, Healing & Redemption",
+        "salience": 0.226
+      },
+      {
+        "concept": "Identity & Reincarnation",
+        "salience": 0.217
+      },
+      {
+        "concept": "Mercy vs. Ruthlessness",
+        "salience": 0.187
+      },
+      {
+        "concept": "Found Family & Fierce Loyalty",
+        "salience": 0.16
+      }
+    ],
+    "localized_story_arcs": [
+      "Rescue / Extraction Mission (Ch 8-10, peak 0.349)",
+      "Siege / Full-Scale War Arc (Ch 40-42, peak 0.373)"
+    ],
+    "plot_turning_points": [
+      {
+        "beat_label": "Act 1: Inciting Shift",
+        "chapter": 9,
+        "hook_snippet": "You have gotten access to the Webway, and a reliable guide.",
+        "impact_score": 0.649,
+        "semantic_shift": 0.713
+      },
+      {
+        "beat_label": "Act 2A: Rising Escalation",
+        "chapter": 17,
+        "hook_snippet": "Crashlanding to Baal From the Lion's eyes My claws grip the steering wheel, and inside the gauntlets, they turn white from the nausea-inducing levels of bone-deep anxiety I struggle with.",
+        "impact_score": 0.473,
+        "semantic_shift": 0.254
+      },
+      {
+        "beat_label": "Act 2B: Midpoint Twist",
+        "chapter": 31,
+        "hook_snippet": "Prospering over Prospero II, elevtric boogaloo There's one thing I have always done.",
+        "impact_score": 0.522,
+        "semantic_shift": 0.345
+      },
+      {
+        "beat_label": "Act 3: Climax Surge",
+        "chapter": 41,
+        "hook_snippet": "Up in the Mountains of Medusa Gusts of wind howl past, making my hair fly.",
+        "impact_score": 0.473,
+        "semantic_shift": 0.253
+      }
+    ],
+    "power_scores": {
+      "High Magic / Mythic & Supernatural": 0.267,
+      "Low / Hidden Supernatural": 0.349,
+      "Mundane / Zero Supernatural": 0.233,
+      "System / LitRPG / Cultivation Driven": 0.176
+    },
+    "power_system_tier": "Low / Hidden Supernatural",
+    "setting_architecture": "Far-Future Spacefaring / Grimdark Sci-Fi",
+    "setting_scores": {
+      "Far-Future Spacefaring / Sci-Fi": 0.132,
+      "Medieval / Pre-Industrial World": 0.187,
+      "Modern Contemporary Earth": 0.006,
+      "Near-Future Cyberpunk / High-Tech": 0.034,
+      "Post-Apocalyptic / Ruined World": 0.281
+    },
+    "worldbuilding_lexicon": [
+      {
+        "mentions": 23,
+        "term": "Lost Primarch"
+      },
+      {
+        "mentions": 23,
+        "term": "Farming Simulator"
+      },
+      {
+        "mentions": 22,
+        "term": "Space Marines"
+      },
+      {
+        "mentions": 19,
+        "term": "Sea of Souls"
+      },
+      {
+        "mentions": 18,
+        "term": "High Gothic"
+      },
+      {
+        "mentions": 16,
+        "term": "Farming Sim"
+      },
+      {
+        "mentions": 15,
+        "term": "Death Guard"
+      },
+      {
+        "mentions": 15,
+        "term": "Nova Cannon"
+      },
+      {
+        "mentions": 15,
+        "term": "High Priestess of Cornburgs"
+      },
+      {
+        "mentions": 14,
+        "term": "Chaos Gods"
+      },
+      {
+        "mentions": 13,
+        "term": "Blood Angels"
+      },
+      {
+        "mentions": 12,
+        "term": "Old Ones"
+      }
+    ]
+  },
+  "file_name": "Rescuing Godlings - red12.epub",
+  "heat_level": "3/5 - Moderate / Sensual",
+  "mood_pie": [
+    {
+      "mood": "Dark & Gritty",
+      "raw_score": 0.849,
+      "share_pct": 23.8
+    },
+    {
+      "mood": "Adventurous & Epic",
+      "raw_score": 0.785,
+      "share_pct": 20.4
+    },
+    {
+      "mood": "Tense & Fast-Paced",
+      "raw_score": 0.733,
+      "share_pct": 17.8
+    },
+    {
+      "mood": "Emotional & Melancholic",
+      "raw_score": 0.641,
+      "share_pct": 13.6
+    },
+    {
+      "mood": "Hopeful & Cozy",
+      "raw_score": 0.634,
+      "share_pct": 13.3
+    },
+    {
+      "mood": "Humorous & Witty",
+      "raw_score": 0.579,
+      "share_pct": 11.1
+    }
+  ],
+  "origin_and_ip": {
+    "beginning_tags_count": 13,
+    "beginning_tags_found": [
+      "In-Progress",
+      "comedy",
+      "warhammer40k",
+      "tallgals",
+      "youdontneedtoknowthelore",
+      "psykermc",
+      "trauma",
+      "longstory",
+      "fun",
+      "primarch",
+      "primarchs",
+      "adventure",
+      "femaleprimarchs"
+    ],
+    "book_summary": "",
+    "detected_franchises": [
+      {
+        "distinct_markers": 12,
+        "ip": "Warhammer 40k",
+        "parent": "Warhammer",
+        "total_hits": 94
+      }
+    ],
+    "has_beginning_tags": true,
+    "ip_classification": "Fanfiction of Single IP (Warhammer 40k)",
+    "is_crossover": false,
+    "is_fanfiction": true,
+    "is_fanfiction_crossover": false,
+    "is_fictional_crossover": false,
+    "is_original_ip": false,
+    "series_status": "Standalone"
+  },
+  "prescribed_genres": [
+    {
+      "chapter_coverage_pct": 88.1,
+      "genre": "Horror",
+      "score": 0.737
+    },
+    {
+      "chapter_coverage_pct": 92.9,
+      "genre": "Thriller & Suspense",
+      "score": 0.553
+    },
+    {
+      "chapter_coverage_pct": 54.8,
+      "genre": "Fantasy",
+      "score": 0.526
+    },
+    {
+      "chapter_coverage_pct": 35.7,
+      "genre": "Science Fiction",
+      "score": 0.583
+    },
+    {
+      "chapter_coverage_pct": 31.0,
+      "genre": "Romance",
+      "score": 0.371
+    },
+    {
+      "chapter_coverage_pct": 33.3,
+      "genre": "Comedy / Satire",
+      "score": 0.368
+    }
+  ],
+  "prescribed_subgenres": [
+    {
+      "bisac": "FIC015010 - FICTION / Gothic",
+      "chapter_coverage_pct": 88.1,
+      "genre": "Horror",
+      "score": 0.65,
+      "subgenre": "Gothic / Psychological Horror"
+    },
+    {
+      "bisac": "FIC009010 - FICTION / Fantasy / Dark Fantasy",
+      "chapter_coverage_pct": 83.3,
+      "genre": "Fantasy",
+      "score": 0.597,
+      "subgenre": "Dark Fantasy / Grimdark"
+    },
+    {
+      "bisac": "FIC019000 - FICTION / Literary",
+      "chapter_coverage_pct": 76.2,
+      "genre": "Literary Fiction",
+      "score": 0.581,
+      "subgenre": "Philosophical / Psychological"
+    },
+    {
+      "bisac": "FIC009090 - FICTION / Fantasy / Sword & Sorcery",
+      "chapter_coverage_pct": 71.4,
+      "genre": "Fantasy",
+      "score": 0.533,
+      "subgenre": "Sword & Sorcery"
+    },
+    {
+      "bisac": "FIC009020 - FICTION / Fantasy / Epic",
+      "chapter_coverage_pct": 42.9,
+      "genre": "Fantasy",
+      "score": 0.474,
+      "subgenre": "High / Epic Fantasy"
+    },
+    {
+      "bisac": "FIC028070 - FICTION / Science Fiction / Apocalyptic",
+      "chapter_coverage_pct": 38.1,
+      "genre": "Science Fiction",
+      "score": 0.458,
+      "subgenre": "Dystopian / Post-Apocalyptic"
+    }
+  ],
+  "prescribed_tropes": [
+    {
+      "coverage_pct": 100.0,
+      "score": 0.759,
+      "tag": "Touch Her and You Die / Protective Lead"
+    },
+    {
+      "coverage_pct": 97.6,
+      "score": 0.749,
+      "tag": "Slow Burn Romance"
+    },
+    {
+      "coverage_pct": 92.9,
+      "score": 0.714,
+      "tag": "Grumpy x Sunshine"
+    },
+    {
+      "coverage_pct": 75.0,
+      "score": 0.68,
+      "tag": "Found Family / Ensemble Cast"
+    }
+  ],
+  "structural_analysis": {
+    "avg_sentence_length": 90.4,
+    "cast_structure": "Multi-POV / Ensemble (28 focal leads)",
+    "chapter_pacing_curve": [
+      {
+        "action_density_pct": 10.9,
+        "chapter": 1,
+        "cliffhanger_score": 0.58,
+        "dialogue_pct": 13.6,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 9.4,
+        "chapter": 2,
+        "cliffhanger_score": 0.86,
+        "dialogue_pct": 0.9,
+        "infodump_flag": true
+      },
+      {
+        "action_density_pct": 11.8,
+        "chapter": 3,
+        "cliffhanger_score": 0.64,
+        "dialogue_pct": 8.5,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 13.2,
+        "chapter": 4,
+        "cliffhanger_score": 0.52,
+        "dialogue_pct": 15.8,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 9.9,
+        "chapter": 5,
+        "cliffhanger_score": 0.66,
+        "dialogue_pct": 30.2,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.5,
+        "chapter": 6,
+        "cliffhanger_score": 0.38,
+        "dialogue_pct": 75.2,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.5,
+        "chapter": 7,
+        "cliffhanger_score": 0.47,
+        "dialogue_pct": 13.4,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.8,
+        "chapter": 8,
+        "cliffhanger_score": 0.28,
+        "dialogue_pct": 6.4,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 9.8,
+        "chapter": 9,
+        "cliffhanger_score": 0.53,
+        "dialogue_pct": 0.0,
+        "infodump_flag": true
+      },
+      {
+        "action_density_pct": 13.0,
+        "chapter": 10,
+        "cliffhanger_score": 0.45,
+        "dialogue_pct": 15.9,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.8,
+        "chapter": 11,
+        "cliffhanger_score": 0.26,
+        "dialogue_pct": 28.9,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.9,
+        "chapter": 12,
+        "cliffhanger_score": 0.6,
+        "dialogue_pct": 25.9,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 13.7,
+        "chapter": 13,
+        "cliffhanger_score": 0.19,
+        "dialogue_pct": 47.1,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.1,
+        "chapter": 14,
+        "cliffhanger_score": 0.65,
+        "dialogue_pct": 18.3,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.8,
+        "chapter": 15,
+        "cliffhanger_score": 0.6,
+        "dialogue_pct": 22.4,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 14.1,
+        "chapter": 16,
+        "cliffhanger_score": 0.53,
+        "dialogue_pct": 20.4,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 13.9,
+        "chapter": 17,
+        "cliffhanger_score": 0.88,
+        "dialogue_pct": 42.1,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.4,
+        "chapter": 18,
+        "cliffhanger_score": 0.58,
+        "dialogue_pct": 10.1,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 14.9,
+        "chapter": 19,
+        "cliffhanger_score": 0.71,
+        "dialogue_pct": 35.7,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 13.3,
+        "chapter": 20,
+        "cliffhanger_score": 0.53,
+        "dialogue_pct": 20.4,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.7,
+        "chapter": 21,
+        "cliffhanger_score": 0.67,
+        "dialogue_pct": 41.5,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.6,
+        "chapter": 22,
+        "cliffhanger_score": 0.54,
+        "dialogue_pct": 5.3,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 13.6,
+        "chapter": 23,
+        "cliffhanger_score": 0.54,
+        "dialogue_pct": 36.2,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.8,
+        "chapter": 24,
+        "cliffhanger_score": 0.78,
+        "dialogue_pct": 29.5,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.4,
+        "chapter": 25,
+        "cliffhanger_score": 0.2,
+        "dialogue_pct": 53.3,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.4,
+        "chapter": 26,
+        "cliffhanger_score": 0.76,
+        "dialogue_pct": 15.3,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 13.0,
+        "chapter": 27,
+        "cliffhanger_score": 0.26,
+        "dialogue_pct": 11.3,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.9,
+        "chapter": 28,
+        "cliffhanger_score": 0.28,
+        "dialogue_pct": 16.7,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.6,
+        "chapter": 29,
+        "cliffhanger_score": 0.83,
+        "dialogue_pct": 40.3,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.6,
+        "chapter": 30,
+        "cliffhanger_score": 0.67,
+        "dialogue_pct": 38.1,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.5,
+        "chapter": 31,
+        "cliffhanger_score": 0.85,
+        "dialogue_pct": 11.5,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.0,
+        "chapter": 32,
+        "cliffhanger_score": 0.57,
+        "dialogue_pct": 19.5,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.1,
+        "chapter": 33,
+        "cliffhanger_score": 0.9,
+        "dialogue_pct": 26.4,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.6,
+        "chapter": 34,
+        "cliffhanger_score": 0.62,
+        "dialogue_pct": 19.8,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.4,
+        "chapter": 35,
+        "cliffhanger_score": 0.3,
+        "dialogue_pct": 43.5,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.6,
+        "chapter": 36,
+        "cliffhanger_score": 0.48,
+        "dialogue_pct": 58.0,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.4,
+        "chapter": 37,
+        "cliffhanger_score": 0.51,
+        "dialogue_pct": 17.2,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.9,
+        "chapter": 38,
+        "cliffhanger_score": 0.56,
+        "dialogue_pct": 35.0,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.7,
+        "chapter": 39,
+        "cliffhanger_score": 0.59,
+        "dialogue_pct": 39.4,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.0,
+        "chapter": 40,
+        "cliffhanger_score": 0.59,
+        "dialogue_pct": 64.8,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 12.6,
+        "chapter": 41,
+        "cliffhanger_score": 0.88,
+        "dialogue_pct": 17.8,
+        "infodump_flag": false
+      },
+      {
+        "action_density_pct": 11.0,
+        "chapter": 42,
+        "cliffhanger_score": 0.49,
+        "dialogue_pct": 73.3,
+        "infodump_flag": false
+      }
+    ],
+    "cliffhanger_index_pct": 56.6,
+    "dialogue_ratio_pct": 30.8,
+    "flesch_kincaid_grade": 21.6,
+    "infodump_chapter_count": 2,
+    "pacing_summary": "Balanced / Steady Pacing (Reader-Voted Quest Format)",
+    "pov_and_tense": {
+      "first_person_pct": 23.9,
+      "past_tense_pct": 27.6,
+      "pov": "Second-Person POV (+10 Guest 1st-Person POV Chapters)",
+      "second_person_pct": 43.0,
+      "tense": "Present Tense",
+      "third_person_pct": 33.2
+    },
+    "prose_fingerprint": {
+      "modifier_density_pct": 14.4,
+      "prose_style": "Balanced Narrative Prose",
+      "sentence_length_std": 9.6,
+      "sentence_rhythm": "Varied Natural Rhythm",
+      "vocabulary_richness_index": 27.42
+    },
+    "target_age_band": "Mature / Adult Genre Fiction (18+ Themes)",
+    "top_characters": [
+      {
+        "active_span": "Ch 3\u201342",
+        "aliases": [],
+        "chapter_presence_pct": 88.1,
+        "display_name": "Atlas \u2014 [Protagonist / Primary Lead]",
+        "graph_centrality": 267,
+        "mentions": 244,
+        "name": "Atlas",
+        "role": "Protagonist / Primary Lead"
+      },
+      {
+        "active_span": "Ch 6\u201342",
+        "aliases": [],
+        "chapter_presence_pct": 88.1,
+        "display_name": "Kas \u2014 [Core Ally / Trusted Companion]",
+        "graph_centrality": 267,
+        "mentions": 157,
+        "name": "Kas",
+        "role": "Core Ally / Trusted Companion"
+      },
+      {
+        "active_span": "Ch 10\u201342",
+        "aliases": [],
+        "chapter_presence_pct": 73.8,
+        "display_name": "Karmilla \u2014 [Core Ally / Trusted Companion]",
+        "graph_centrality": 241,
+        "mentions": 139,
+        "name": "Karmilla",
+        "role": "Core Ally / Trusted Companion"
+      },
+      {
+        "active_span": "Ch 1\u201342",
+        "aliases": [
+          "Sangy"
+        ],
+        "chapter_presence_pct": 57.1,
+        "display_name": "Sanguinius \u2014 [Core Ally / Trusted Companion]",
+        "graph_centrality": 169,
+        "mentions": 119,
+        "name": "Sanguinius",
+        "role": "Core Ally / Trusted Companion"
+      },
+      {
+        "active_span": "Ch 2\u201342",
+        "aliases": [],
+        "chapter_presence_pct": 83.3,
+        "display_name": "Lion \u2014 [Core Ally / Trusted Companion]",
+        "graph_centrality": 251,
+        "mentions": 112,
+        "name": "Lion",
+        "role": "Core Ally / Trusted Companion"
+      },
+      {
+        "active_span": "Ch 3\u201342",
+        "aliases": [],
+        "chapter_presence_pct": 95.2,
+        "display_name": "Atlanta \u2014 [Deuteragonist / Primary Foil]",
+        "graph_centrality": 273,
+        "mentions": 98,
+        "name": "Atlanta",
+        "role": "Deuteragonist / Primary Foil"
+      },
+      {
+        "active_span": "Ch 8\u201341",
+        "aliases": [
+          "Phersy"
+        ],
+        "chapter_presence_pct": 71.4,
+        "display_name": "Phersephone (aka Phersy) \u2014 [Major Recurring Cast]",
+        "graph_centrality": 233,
+        "mentions": 85,
+        "name": "Phersephone",
+        "role": "Major Recurring Cast"
+      },
+      {
+        "active_span": "Ch 7\u201342",
+        "aliases": [],
+        "chapter_presence_pct": 61.9,
+        "display_name": "Ariel \u2014 [Major Recurring Cast]",
+        "graph_centrality": 200,
+        "mentions": 68,
+        "name": "Ariel",
+        "role": "Major Recurring Cast"
+      },
+      {
+        "active_span": "Ch 10\u201342",
+        "aliases": [],
+        "chapter_presence_pct": 54.8,
+        "display_name": "Sunshine \u2014 [Major Recurring Cast]",
+        "graph_centrality": 184,
+        "mentions": 58,
+        "name": "Sunshine",
+        "role": "Major Recurring Cast"
+      },
+      {
+        "active_span": "Ch 3\u201342",
+        "aliases": [],
+        "chapter_presence_pct": 78.6,
+        "display_name": "Nails \u2014 [Major Recurring Cast]",
+        "graph_centrality": 251,
+        "mentions": 47,
+        "name": "Nails",
+        "role": "Major Recurring Cast"
+      }
+    ]
+  },
+  "total_chapters_in_book": 42,
+  "total_chapters_scanned": 42,
+  "unicorn_diagnostics": {
+    "audiobook_readiness": "60/100 - Moderate Focus Needed",
+    "ending_scores": {
+      "Bittersweet / Open Ending": 0.252,
+      "Happily Ever After (HEA)": 0.206,
+      "Series Cliffhanger / Unresolved": 0.205,
+      "Tragic / Bleak Ending": 0.172
+    },
+    "ending_type": "Ongoing / Unresolved Arc (Bittersweet / Open Ending)",
+    "epistolary_chapter_count": 0,
+    "filler_chapter_count": 0,
+    "filler_chapters": [],
+    "final_sentiment": 0.977,
+    "flashback_chapter_count": 0,
+    "relationship_arcs": [
+      {
+        "act1_sentiment": -0.02,
+        "act3_sentiment": 0.26,
+        "arc_type": "Complex / High-Tension Dynamic",
+        "pair": "Atlanta & Kas"
+      },
+      {
+        "act1_sentiment": 0.06,
+        "act3_sentiment": 0.22,
+        "arc_type": "Steady Bond / Loyal Partners",
+        "pair": "Atlanta & Lion"
+      },
+      {
+        "act1_sentiment": 0.04,
+        "act3_sentiment": 0.34,
+        "arc_type": "Complex / High-Tension Dynamic",
+        "pair": "Atlanta & Karmilla"
+      },
+      {
+        "act1_sentiment": 0.06,
+        "act3_sentiment": 0.08,
+        "arc_type": "Complex / High-Tension Dynamic",
+        "pair": "Atlanta & Atlas"
+      },
+      {
+        "act1_sentiment": 0.25,
+        "act3_sentiment": 0.22,
+        "arc_type": "Steady Bond / Loyal Partners",
+        "pair": "Atlas & Sanguinius"
+      },
+      {
+        "act1_sentiment": -0.03,
+        "act3_sentiment": 0.39,
+        "arc_type": "Complex / High-Tension Dynamic",
+        "pair": "Karmilla & Lion"
+      }
+    ],
+    "spoiler_free_glossary": [
+      {
+        "character": "Atlas",
+        "first_appearance_line": "Tears drip alongside blood, as they warily await their fate- You alone can reach them."
+      },
+      {
+        "character": "Kas",
+        "first_appearance_line": "Atlanta, merciless as always, makes her sister Kas eat dirt by using her as a club, hitting the ground."
+      },
+      {
+        "character": "Karmilla",
+        "first_appearance_line": "\u2014 Voting closed \u2014 72 voters Sunshine \u26052/3 +Sunshine as a nickname/petname \u260527/47 Karmilla \u260529/48 Carmilla \u26055/10 Dracula \u26052/2 Echo \u26056/6 Karstein \u260512/16 \"Hello Atlanta,\" you greet her with a nod and receive one back."
+      },
+      {
+        "character": "Sanguinius",
+        "first_appearance_line": "Sanguinius, the golden retriever-made demigod, the literal beacon of light and righteousness in the Sea that you desperately want to throw yourself at."
+      },
+      {
+        "character": "Lion",
+        "first_appearance_line": "Lion, and if I'm right he's currently living alone in a forest filled with building-sized warp monsters,\" you add."
+      },
+      {
+        "character": "Atlanta",
+        "first_appearance_line": "Running for Atlanta You have chosen to go for Angron first."
+      }
+    ],
+    "timeline_structure": "Interactive Quest / Reader-Voted Fiction"
+  }
+}

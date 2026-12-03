@@ -1,0 +1,609 @@
+{
+  "tropes": {
+    "Enemies to Lovers": {
+      "anchor": "Two rivals or enemies who despise each other slowly develop intense romantic attraction and trust.",
+      "keywords": [
+        "rival",
+        "enemy",
+        "hate",
+        "loathe",
+        "nemesis",
+        "truce",
+        "antagonist",
+        "banter",
+        "resentment",
+        "despise"
+      ],
+      "regex": [
+        "\\b(?:rival|enemy|hate|loathe|nemesis|truce|antagonist|banter|resentment|despise)\\b"
+      ]
+    },
+    "Grumpy x Sunshine": {
+      "anchor": "A brooding, cynical, stoic character paired with an optimistic, warm, cheerful partner who softens them.",
+      "keywords": [
+        "scowl",
+        "brooding",
+        "sunshine",
+        "cheerful",
+        "grumpy",
+        "stoic",
+        "grin",
+        "soften",
+        "glare",
+        "warmth"
+      ],
+      "regex": [
+        "\\b(?:scowl|brooding|sunshine|cheerful|grumpy|stoic|grin|soften|glare|warmth)\\b"
+      ]
+    },
+    "Forced Proximity / Only One Bed": {
+      "anchor": "Characters trapped together in a cabin, storm, cell, or forced to share a single bed or small quarters.",
+      "keywords": [
+        "trapped",
+        "snowstorm",
+        "cabin",
+        "handcuffed",
+        "bunk",
+        "quarters",
+        "sheltered",
+        "stranded",
+        "confined",
+        "mattress"
+      ],
+      "regex": [
+        "only one bed",
+        "share\\s+(?:a|the)\\s+bed"
+      ]
+    },
+    "Fake Dating / Marriage of Convenience": {
+      "anchor": "Two characters pretend to be in a romantic relationship or enter a contract marriage for mutual benefit.",
+      "keywords": [
+        "pretend",
+        "arrangement",
+        "contract",
+        "fiance",
+        "facade",
+        "reputation",
+        "act",
+        "agreement",
+        "convince",
+        "charade"
+      ],
+      "regex": [
+        "fake\\s+(?:dating|relationship|girlfriend|boyfriend)",
+        "marriage\\s+of\\s+convenience"
+      ]
+    },
+    "Slow Burn Romance": {
+      "anchor": "Lingering glances, agonizing restraint, unspoken longing, and gradual emotional buildup over many chapters.",
+      "keywords": [
+        "restraint",
+        "longing",
+        "unspoken",
+        "tension",
+        "brush",
+        "linger",
+        "patience",
+        "yearning",
+        "glance",
+        "heartbeat"
+      ],
+      "regex": [
+        "\\b(?:restraint|longing|unspoken|tension|brush|linger|patience|yearning|glance|heartbeat)\\b"
+      ]
+    },
+    "Second Chance Romance": {
+      "anchor": "Former lovers or estranged childhood sweethearts reunite years later to confront past heartbreak and rekindle love.",
+      "keywords": [
+        "ex",
+        "years",
+        "reunite",
+        "past",
+        "heartbreak",
+        "forgive",
+        "memories",
+        "goodbye",
+        "return",
+        "regret"
+      ],
+      "regex": [
+        "\\b(?:ex|years|reunite|past|heartbreak|forgive|memories|goodbye|return|regret)\\b"
+      ]
+    },
+    "Touch Her and You Die / Protective Lead": {
+      "anchor": "Fiercely possessive, overprotective guardian who threatens lethal vengeance on anyone who harms their loved one.",
+      "keywords": [
+        "mine",
+        "protect",
+        "threat",
+        "snarl",
+        "hurt",
+        "shield",
+        "vengeance",
+        "harm",
+        "possessive",
+        "wrath"
+      ],
+      "regex": [
+        "\\b(?:mine|protect|threat|snarl|hurt|shield|vengeance|harm|possessive|wrath)\\b"
+      ]
+    },
+    "Found Family": {
+      "anchor": "A ragtag group of misfits, outcasts, or companions who bond deeply and become fiercely loyal chosen family.",
+      "keywords": [
+        "crew",
+        "companions",
+        "loyalty",
+        "misfit",
+        "protect",
+        "family",
+        "bond",
+        "comrades",
+        "shelter",
+        "belong"
+      ],
+      "regex": [
+        "\\b(?:crew|companions|loyalty|misfit|protect|family|bond|comrades|shelter|belong)\\b"
+      ]
+    },
+    "The Chosen One / Ancient Prophecy": {
+      "anchor": "A protagonist foretold by ancient prophecy to wield a legendary power and defeat a great darkness.",
+      "keywords": [
+        "prophecy",
+        "destiny",
+        "foretold",
+        "chosen",
+        "oracle",
+        "birthright",
+        "heir",
+        "savior",
+        "awakening",
+        "mark"
+      ],
+      "regex": [
+        "\\b(?:prophecy|destiny|foretold|chosen|oracle|birthright|heir|savior|awakening|mark)\\b"
+      ]
+    },
+    "Secret Royalty / Hidden Heir": {
+      "anchor": "An orphan or commoner discovers they possess royal blood and are the rightful heir to a usurped throne.",
+      "keywords": [
+        "bloodline",
+        "heir",
+        "throne",
+        "birthright",
+        "crown",
+        "usurper",
+        "bastard",
+        "lineage",
+        "royal",
+        "kingdom"
+      ],
+      "regex": [
+        "\\b(?:bloodline|heir|throne|birthright|crown|usurper|bastard|lineage|royal|kingdom)\\b"
+      ]
+    },
+    "Magic Academy / Tournament Arc": {
+      "anchor": "Students attending a magical school or martial sect, competing in trials, duels, and ranking tournaments.",
+      "keywords": [
+        "academy",
+        "headmaster",
+        "dormitory",
+        "duel",
+        "arena",
+        "tournament",
+        "bracket",
+        "exam",
+        "instructor",
+        "initiate"
+      ],
+      "regex": [
+        "\\b(?:academy|headmaster|dormitory|duel|arena|tournament|bracket|exam|instructor|initiate)\\b"
+      ]
+    },
+    "System Apocalypse": {
+      "anchor": "Modern Earth suddenly integrated into a deadly multiverse RPG system with monsters, tutorials, and survival classes.",
+      "keywords": [
+        "integration",
+        "tutorial",
+        "apocalypse",
+        "monsters",
+        "class",
+        "earth",
+        "system",
+        "survivors",
+        "rifts",
+        "mana"
+      ],
+      "regex": [
+        "System\\s+Integration|Tutorial\\s+Begins"
+      ]
+    },
+    "Dungeon Core / Kingdom Building": {
+      "anchor": "Managing a dungeon floor, summoning monsters, constructing fortresses, managing resources, and growing a territory.",
+      "keywords": [
+        "core",
+        "territory",
+        "fortress",
+        "resources",
+        "population",
+        "traps",
+        "expansion",
+        "settlement",
+        "craft",
+        "upkeep"
+      ],
+      "regex": [
+        "\\b(?:core|territory|fortress|resources|population|traps|expansion|settlement|craft|upkeep)\\b"
+      ]
+    },
+    "Time Loop / Regression": {
+      "anchor": "A character relives the same day repeatedly or travels back in time with future memories to fix past mistakes.",
+      "keywords": [
+        "loop",
+        "reset",
+        "regress",
+        "timeline",
+        "memory",
+        "foreknowledge",
+        "repeat",
+        "rewind",
+        "past",
+        "alter"
+      ],
+      "regex": [
+        "regressed|time\\s+loop|reliving\\s+the\\s+same"
+      ]
+    },
+    "Villainess / Reincarnated Antagonist": {
+      "anchor": "Reborn as the doomed villainess or side character of a novel or otome game, scheming to avoid death flags.",
+      "keywords": [
+        "villainess",
+        "heroine",
+        "engagement",
+        "annulment",
+        "plot",
+        "duke",
+        "flag",
+        "novel",
+        "reincarnated",
+        "original"
+      ],
+      "regex": [
+        "death\\s+flag|annul\\s+our\\s+engagement"
+      ]
+    },
+    "Weak to Strong / Overpowered Lead": {
+      "anchor": "An underestimated underdog trains relentlessly, unlocks hidden cheats, and becomes overwhelmingly powerful.",
+      "keywords": [
+        "underdog",
+        "trash",
+        "bottleneck",
+        "breakthrough",
+        "rank",
+        "overpowered",
+        "ascend",
+        "training",
+        "dominate",
+        "monster"
+      ],
+      "regex": [
+        "\\b(?:underdog|trash|bottleneck|breakthrough|rank|overpowered|ascend|training|dominate|monster)\\b"
+      ]
+    },
+    "Morally Gray Antihero / Villain Lead": {
+      "anchor": "A ruthless, pragmatic protagonist willing to manipulate, steal, or kill without remorse to achieve their goals.",
+      "keywords": [
+        "ruthless",
+        "pragmatic",
+        "manipulate",
+        "cynical",
+        "scheme",
+        "mercenary",
+        "morals",
+        "cold",
+        "villain",
+        "calculating"
+      ],
+      "regex": [
+        "\\b(?:ruthless|pragmatic|manipulate|cynical|scheme|mercenary|morals|cold|villain|calculating)\\b"
+      ]
+    },
+    "Heist / Mastermind Crew": {
+      "anchor": "A specialized team of thieves, con artists, and hackers executing an elaborate, high-stakes infiltration.",
+      "keywords": [
+        "vault",
+        "blueprint",
+        "infiltrate",
+        "con",
+        "safecracker",
+        "crew",
+        "guard",
+        "laser",
+        "decoy",
+        "score"
+      ],
+      "regex": [
+        "\\b(?:vault|blueprint|infiltrate|con|safecracker|crew|guard|laser|decoy|score)\\b"
+      ]
+    },
+    "Revenge Quest": {
+      "anchor": "A protagonist driven by betrayal or tragedy hunts down everyone responsible to exact ruthless vengeance.",
+      "keywords": [
+        "revenge",
+        "vengeance",
+        "betrayal",
+        "avenge",
+        "payback",
+        "slaughter",
+        "traitor",
+        "retribution",
+        "oath",
+        "hunt"
+      ],
+      "regex": [
+        "\\b(?:revenge|vengeance|betrayal|avenge|payback|slaughter|traitor|retribution|oath|hunt)\\b"
+      ]
+    },
+    "Unreliable Narrator / Amnesia": {
+      "anchor": "A narrator hiding dark truths, suffering memory loss, hallucinations, or distorting reality for the reader.",
+      "keywords": [
+        "amnesia",
+        "forgot",
+        "memory",
+        "blackout",
+        "hallucination",
+        "lie",
+        "delusion",
+        "fragment",
+        "truth",
+        "insanity"
+      ],
+      "regex": [
+        "\\b(?:amnesia|forgot|memory|blackout|hallucination|lie|delusion|fragment|truth|insanity)\\b"
+      ]
+    },
+    "Found Family / Caretaker Sanctuary": {
+      "keywords": [
+        "headpat",
+        "lollipop",
+        "cuddle",
+        "hug",
+        "protect",
+        "sisters",
+        "safe",
+        "comfort",
+        "family",
+        "tears"
+      ],
+      "regex": [
+        "\\b(?:headpat|lollipop|cuddle\\s+pile|hugged|protect\\s+(?:her|them)|little\\s+sister)\\b"
+      ],
+      "anchor": "Protective guardian rescuing traumatized wards, headpats, comfort food, found siblings, and emotional healing."
+    },
+    "Xianxia / Cultivation Parody": {
+      "keywords": [
+        "jade beauty",
+        "courting death",
+        "cultivation",
+        "sect",
+        "nascent soul",
+        "golden core",
+        "daoist",
+        "heavenly"
+      ],
+      "regex": [
+        "\\b(?:jade\\s+beaut(?:y|ies)|courting\\s+death|nascent\\s+soul|golden\\s+core|fellow\\s+daoist)\\b"
+      ],
+      "anchor": "Playful satire of Eastern cultivation tropes, jade beauties, young masters, courting death, and heavenly sects."
+    }
+  },
+  "moods": {
+    "Dark & Gritty": {
+      "anchor": "Bleak, ruthless, violent, morally ambiguous atmosphere filled with despair, cruelty, and heavy stakes.",
+      "keywords": [
+        "blood",
+        "bleak",
+        "despair",
+        "cruel",
+        "corpse",
+        "shadow",
+        "grim",
+        "brutal",
+        "rotting",
+        "merciless"
+      ],
+      "regex": [
+        "\\b(?:blood|bleak|despair|cruel|corpse|shadow|grim|brutal|rotting|merciless)\\b"
+      ]
+    },
+    "Tense & Fast-Paced": {
+      "anchor": "Relentless suspense, ticking clocks, chases, ambushes, paranoia, and breathless high-stakes danger.",
+      "keywords": [
+        "sprint",
+        "heartbeat",
+        "ambush",
+        "panic",
+        "escape",
+        "deadline",
+        "gunfire",
+        "trap",
+        "urgent",
+        "adrenaline"
+      ],
+      "regex": [
+        "\\b(?:sprint|heartbeat|ambush|panic|escape|deadline|gunfire|trap|urgent|adrenaline)\\b"
+      ]
+    },
+    "Adventurous & Epic": {
+      "anchor": "Sweeping journeys, grand battles, exploration of unknown lands, heroic quests, and thrilling discovery.",
+      "keywords": [
+        "quest",
+        "horizon",
+        "expedition",
+        "journey",
+        "battle",
+        "empire",
+        "explore",
+        "legend",
+        "voyage",
+        "realm"
+      ],
+      "regex": [
+        "\\b(?:quest|horizon|expedition|journey|battle|empire|explore|legend|voyage|realm)\\b"
+      ]
+    },
+    "Emotional & Melancholic": {
+      "anchor": "Heartbreaking grief, longing, bittersweet memories, vulnerability, tears, and deep emotional catharsis.",
+      "keywords": [
+        "tears",
+        "grief",
+        "ache",
+        "longing",
+        "sorrow",
+        "heartbreak",
+        "weep",
+        "loss",
+        "fragile",
+        "farewell"
+      ],
+      "regex": [
+        "\\b(?:tears|grief|ache|longing|sorrow|heartbreak|weep|loss|fragile|farewell)\\b"
+      ]
+    },
+    "Hopeful & Cozy": {
+      "anchor": "Warm, comforting, uplifting atmosphere centered on kindness, tea, friendship, healing, and gentle joy.",
+      "keywords": [
+        "warmth",
+        "smile",
+        "tea",
+        "laughter",
+        "gentle",
+        "comfort",
+        "sunlight",
+        "hope",
+        "kindness",
+        "hearth"
+      ],
+      "regex": [
+        "\\b(?:warmth|smile|tea|laughter|gentle|comfort|sunlight|hope|kindness|hearth)\\b"
+      ]
+    },
+    "Humorous & Witty": {
+      "anchor": "Sarcastic banter, comedic mishaps, absurdity, jokes, and lighthearted playful dialogue.",
+      "keywords": [
+        "laugh",
+        "grin",
+        "sarcasm",
+        "ridiculous",
+        "joke",
+        "absurd",
+        "chuckle",
+        "banter",
+        "idiots",
+        "hilarious"
+      ],
+      "regex": [
+        "\\b(?:laugh|grin|sarcasm|ridiculous|joke|absurd|chuckle|banter|idiots|hilarious)\\b"
+      ]
+    }
+  },
+  "heat_levels": {
+    "Explicit / High Spice": {
+      "anchor": "Explicit sexual scenes, graphic erotic intimacy, passionate physical encounters, and sensual detail.",
+      "keywords": [
+        "moan",
+        "groan",
+        "thrust",
+        "naked",
+        "climax",
+        "thighs",
+        "erotic",
+        "pleasure",
+        "undress",
+        "sheets"
+      ],
+      "regex": [
+        "\\b(?:cock|pussy|clit|erection|orgasm|nipples)\\b"
+      ]
+    },
+    "Sensual / Steamy": {
+      "anchor": "Passionate kissing, heavy petting, romantic tension, and fade-to-black or moderately descriptive intimacy.",
+      "keywords": [
+        "kissed",
+        "breathless",
+        "caress",
+        "desire",
+        "lips",
+        "embrace",
+        "seductive",
+        "ache",
+        "shirtless",
+        "straddle"
+      ],
+      "regex": []
+    }
+  },
+  "content_warnings": {
+    "Graphic Violence & Gore": {
+      "anchor": "Visceral bloodshed, mutilation, torture, severed limbs, entrails, and brutal physical carnage.",
+      "keywords": [
+        "gore",
+        "entrails",
+        "severed",
+        "mutilated",
+        "torture",
+        "dismember",
+        "viscera",
+        "slaughter",
+        "decapitate",
+        "artery"
+      ],
+      "regex": []
+    },
+    "Strong Profanity": {
+      "anchor": "Frequent harsh swearing, explicit curses, and vulgar language in dialogue and narration.",
+      "keywords": [
+        "fuck",
+        "shit",
+        "bitch",
+        "bastard",
+        "asshole"
+      ],
+      "regex": [
+        "\\b(?:fuck\\w*|shit\\w*|bitch\\w*|motherfuck\\w*)\\b"
+      ]
+    },
+    "Abuse & Trauma": {
+      "anchor": "Depictions of domestic abuse, captivity, psychological torment, bullying, or severe emotional trauma.",
+      "keywords": [
+        "abuse",
+        "captive",
+        "trauma",
+        "assault",
+        "bruise",
+        "torment",
+        "cruelty",
+        "victim",
+        "helpless",
+        "cage"
+      ],
+      "regex": []
+    },
+    "Death & Grief": {
+      "anchor": "Major character deaths, funerals, mourning, terminal illness, and bereavement.",
+      "keywords": [
+        "funeral",
+        "grave",
+        "coffin",
+        "mourning",
+        "corpse",
+        "grief",
+        "widow",
+        "burial",
+        "dying",
+        "terminal"
+      ],
+      "regex": []
+    }
+  }
+}
